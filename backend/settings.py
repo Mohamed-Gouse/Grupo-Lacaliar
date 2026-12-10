@@ -14,7 +14,7 @@ ALLOWED_HOSTS = [
     host.strip()
     for host in os.environ.get(
         "DJANGO_ALLOWED_HOSTS",
-        "localhost,127.0.0.1,grupolacaliar.onrender.com",
+        "localhost,127.0.0.1,grupolacaliar.onrender.com,grupolacaliar.com,www.grupolacaliar.com",
     ).split(",")
     if host.strip()
 ]
@@ -27,7 +27,7 @@ CSRF_TRUSTED_ORIGINS = [
     origin.strip()
     for origin in os.environ.get(
         "DJANGO_CSRF_TRUSTED_ORIGINS",
-        "https://grupolacaliar.onrender.com",
+        "https://grupolacaliar.onrender.com,https://grupolacaliar.com,https://www.grupolacaliar.com",
     ).split(",")
     if origin.strip()
 ]
