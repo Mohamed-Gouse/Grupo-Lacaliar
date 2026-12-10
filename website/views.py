@@ -4,15 +4,9 @@ from django.shortcuts import redirect, render
 from django.urls import reverse
 from django.views.decorators.http import require_GET
 
-from .content import CONTACT, PAGES, person_structured_data
+from .content import PAGES, person_structured_data
 from .forms import ContactForm
 from .models import ContactInquiry
-
-SUCCESS_MESSAGE = (
-    "Thank you. Your message has been received and recorded. "
-    "A reply will follow once the firm’s contact channels are confirmed."
-)
-
 
 def render_page(request, page_id, template, **extra):
     context = {"page_id": page_id, "page": PAGES[page_id], **extra}
@@ -56,10 +50,7 @@ def contact(request):
                     subject=form.cleaned_data["subject"],
                     message=form.cleaned_data["message"],
                 )
-            if CONTACT["email"] or CONTACT["phone"]:
-                messages.success(request, "Thank you. Your message has been received.")
-            else:
-                messages.success(request, SUCCESS_MESSAGE)
+            messages.success(request, "Thank you. Your message has been received.")
             return redirect(reverse("contact"))
     else:
         form = ContactForm()

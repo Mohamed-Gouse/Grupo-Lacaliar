@@ -28,20 +28,7 @@
         <p class="text-xs font-medium uppercase tracking-[0.16em] text-gold">Contact</p>
         <ul class="mt-5 space-y-3 text-sm text-ivory/85">
           <li>
-            Email:
-            {% if contact.email %}
-              <a class="text-ivory underline" href="mailto:{{ contact.email }}">{{ contact.email }}</a>
-            {% else %}
-              To Be Announced
-            {% endif %}
-          </li>
-          <li>
-            Phone:
-            {% if contact.phone %}
-              <a class="text-ivory underline" href="tel:{{ contact.phone }}">{{ contact.phone }}</a>
-            {% else %}
-              To Be Announced
-            {% endif %}
+            <a class="text-ivory underline" href="mailto:{{ contact.email }}">{{ contact.email }}</a>
           </li>
           <li>
             <address class="not-italic">

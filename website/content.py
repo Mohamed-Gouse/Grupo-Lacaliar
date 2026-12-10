@@ -94,8 +94,7 @@ OVERVIEW = {
     "approach": (
         "The firm considers residential and commercial property for acquisition, "
         "sale, and investment. An opportunity is reviewed for how it fits the "
-        "portfolio and how it can be looked after. Target returns, preferred "
-        "cities, and transaction sizes are not published until they are formally set."
+        "portfolio and how it can be looked after."
     ),
     "activities_title": "Core business activities",
     "activities": [
@@ -184,15 +183,11 @@ FINANCIAL_INDICATORS = [
 FINANCIAL_DISTINCTIONS = [
     {
         "title": "Net worth",
-        "body": "Estimated company net worth is an equity figure. It is what remains after obligations, once a verified number is available.",
+        "body": "Estimated company net worth is an equity figure. It is what remains after obligations.",
     },
     {
         "title": "Gross asset value",
         "body": "Total asset value is a gross figure. It is not net worth, and it is not a valuation opinion on the company.",
-    },
-    {
-        "title": "No valuation published",
-        "body": "This site does not state a company valuation. Portfolio value and transaction volume are separate measures and are not substitutes for one.",
     },
 ]
 
@@ -201,12 +196,6 @@ OWNER = {
     "name": "José Guadalupe Marty Martínez",
     "designation": "Owner, Grupo Lacaliar",
     "role": "Owner",
-    "statement_approved": False,
-    "notice": (
-        "Placeholder text. A full biography and personal statement will replace "
-        "it when an approved version is provided. Qualifications, prior roles, "
-        "and distinctions are omitted until they are confirmed."
-    ),
     "paragraphs": [
         (
             "He directs the firm’s real estate investment and asset management "
@@ -220,10 +209,6 @@ OWNER = {
         (
             "The firm invests in residential and commercial real estate and "
             "manages those assets with a long view of value."
-        ),
-        (
-            "The work is the point of this profile. It does not set out a "
-            "career history, prior roles, or qualifications."
         ),
     ],
 }
@@ -386,7 +371,7 @@ SERVICES = [
             },
             {
                 "title": "Asset performance monitoring",
-                "body": "The firm follows how assets are performing against the purpose set for them. Performance figures are not published here.",
+                "body": "The firm follows how assets are performing against the purpose set for them.",
             },
             {
                 "title": "Property management coordination",
@@ -394,7 +379,7 @@ SERVICES = [
             },
             {
                 "title": "Long-term asset value optimization",
-                "body": "Management is aimed at protecting and improving asset value over time. Results are not stated until they are verified.",
+                "body": "Management is aimed at protecting and improving asset value over time.",
             },
         ],
     },
@@ -453,7 +438,7 @@ APPROACH = {
         {
             "number": "04",
             "title": "Long-term value creation",
-            "body": "The aim is value that can be sustained in the asset. The firm does not publish performance claims on this site.",
+            "body": "The aim is value that can be sustained in the asset.",
         },
         {
             "number": "05",
@@ -500,7 +485,7 @@ CONTACT = {
         "or a residential or commercial property matter."
     ),
     # Leave None until a verified address is ready to publish. Do not invent one.
-    "email": None,
+    "email": "info@grupolacaliar.com",
     "phone": None,
     "address": [
         "Av. Paseo de la Reforma 250",
@@ -551,7 +536,7 @@ PAGES = {
         "image": "interior",
         "eyebrow": "Leadership",
         "heading": "Leadership & Vision",
-        "lede": "Ownership, direction, and the messages the firm will publish as they are approved.",
+        "lede": "Ownership and direction of the firm’s investment and asset management work.",
         "crumb": "Leadership",
     },
     "business": {
@@ -593,7 +578,7 @@ PAGES = {
         "image": "facade",
         "eyebrow": "Contact",
         "heading": "Let's Build Opportunities Together",
-        "lede": "Send a message to the team. Email and telephone will be published once they are confirmed.",
+        "lede": "Send a message to the team.",
         "crumb": "Contact",
     },
     "privacy": {
@@ -635,12 +620,8 @@ def present_financials():
         if item["kind"] == "money" and currency not in {"USD", "MXN"}:
             raise ValueError(f"{item['id']} must use USD or MXN.")
         if item["value"] is None:
-            figure = "To Be Announced"
-            if item["kind"] == "count":
-                meta = "Count — not a monetary amount"
-            else:
-                meta = f"Denominated in {currency}"
-        elif item["kind"] == "count":
+            continue
+        if item["kind"] == "count":
             figure = _format_number(item["value"])
             meta = "Count — not a monetary amount"
         else:
@@ -651,7 +632,7 @@ def present_financials():
 
 
 def display_name(person):
-    return person["name"] or "To Be Announced"
+    return person["name"] or ""
 
 
 def structured_data(absolute_url):
@@ -663,6 +644,7 @@ def structured_data(absolute_url):
                 "name": COMPANY["name"],
                 "url": absolute_url,
                 "description": COMPANY["summary"],
+                "email": CONTACT["email"],
                 "address": {
                     "@type": "PostalAddress",
                     "addressCountry": "MX",

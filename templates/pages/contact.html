@@ -13,21 +13,7 @@
           <div>
             <dt class="text-xs font-medium uppercase tracking-[0.14em] text-navy">Email</dt>
             <dd class="m-0 mt-2">
-              {% if contact.email %}
-                <a class="text-navy underline" href="mailto:{{ contact.email }}">{{ contact.email }}</a>
-              {% else %}
-                To Be Announced
-              {% endif %}
-            </dd>
-          </div>
-          <div>
-            <dt class="text-xs font-medium uppercase tracking-[0.14em] text-navy">Phone</dt>
-            <dd class="m-0 mt-2">
-              {% if contact.phone %}
-                <a class="text-navy underline" href="tel:{{ contact.phone }}">{{ contact.phone }}</a>
-              {% else %}
-                To Be Announced
-              {% endif %}
+              <a class="text-navy underline" href="mailto:{{ contact.email }}">{{ contact.email }}</a>
             </dd>
           </div>
           <div>
