@@ -5,6 +5,7 @@ from django.core.mail import EmailMessage
 from django.http import HttpResponse
 from django.shortcuts import redirect, render
 from django.urls import reverse
+from django.utils.translation import gettext as _
 from django.views.decorators.http import require_GET
 
 from .content import CONTACT, PAGES, person_structured_data
@@ -85,7 +86,7 @@ def contact(request):
                     _send_inquiry_email(inquiry)
                 except Exception:
                     logger.exception("Failed to email contact inquiry %s", inquiry.pk)
-            messages.success(request, "Thank you. Your message has been received.")
+            messages.success(request, _("Thank you. Your message has been received."))
             return redirect(reverse("contact"))
     else:
         form = ContactForm()

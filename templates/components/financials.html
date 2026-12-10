@@ -1,10 +1,11 @@
+{% load i18n %}
 <section class="on-dark section bg-navy text-ivory" aria-labelledby="glance-heading">
   <div class="container-page">
     <div data-reveal>
-      <p class="kicker kicker-light">Financial profile</p>
-      <h2 id="glance-heading" class="mt-5 max-w-3xl text-4xl text-ivory md:text-6xl">Company at a Glance</h2>
+      <p class="kicker kicker-light">{% trans "Financial profile" %}</p>
+      <h2 id="glance-heading" class="mt-5 max-w-3xl text-4xl text-ivory md:text-6xl">{% trans "Company at a Glance" %}</h2>
       {% if financials %}
-        <p class="mt-6 max-w-2xl text-ivory/80">{{ currency_note }} Counts are separate from money.</p>
+        <p class="mt-6 max-w-2xl text-ivory/80">{{ currency_note }} {% trans "Counts are separate from money." %}</p>
       {% endif %}
     </div>
     <div class="mt-12 grid gap-8 border-t border-white/15 pt-8 md:grid-cols-2" data-reveal>

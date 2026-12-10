@@ -1,0 +1,1061 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Grupo Lacaliar\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid ""
+"%(name)s is a real estate investment and asset management company based in "
+"%(location)s."
+msgstr ""
+"%(name)s es una empresa de inversión inmobiliaria y gestión de activos con "
+"sede en %(location)s."
+
+msgid ""
+"A Mexico-based real estate investment and asset management company focused "
+"on residential and commercial property."
+msgstr ""
+"Una empresa mexicana de inversión inmobiliaria y gestión de activos enfocada"
+" en propiedades residenciales y comerciales."
+
+msgid ""
+"A Mexico-based real estate investment and asset management organization."
+msgstr ""
+"Una organización mexicana de inversión inmobiliaria y gestión de activos."
+
+msgid ""
+"A long view of residential and commercial property, held and managed with "
+"care."
+msgstr ""
+"Una visión de largo plazo de la propiedad residencial y comercial, mantenida"
+" y administrada con cuidado."
+
+msgid ""
+"A practice of strategy, acquisition, portfolio building, and the evaluation "
+"of opportunities."
+msgstr ""
+"Una práctica de estrategia, adquisición, construcción de portafolio y "
+"evaluación de oportunidades."
+
+msgid "About Grupo Lacaliar"
+msgstr "Acerca de Grupo Lacaliar"
+
+msgid "About Grupo Lacaliar | Real Estate Investment"
+msgstr "Acerca de Grupo Lacaliar | Inversión inmobiliaria"
+
+msgid ""
+"About Grupo Lacaliar, a Mexico-based real estate investment and asset "
+"management company. Philosophy, approach, activities, and headquarters."
+msgstr ""
+"Acerca de Grupo Lacaliar, una empresa mexicana de inversión inmobiliaria y "
+"gestión de activos. Filosofía, enfoque, actividades y sede."
+
+msgid "Acquisition is how selected property enters the portfolio."
+msgstr ""
+"La adquisición es la forma en que la propiedad seleccionada entra al "
+"portafolio."
+
+msgid ""
+"Acquisition, sale, investment, and management of residential property as "
+"part of the firm’s asset base."
+msgstr ""
+"Adquisición, venta, inversión y administración de propiedad residencial como"
+" parte de la base de activos de la firma."
+
+msgid ""
+"Acquisition, sale, investment, and portfolio management of commercial "
+"property."
+msgstr ""
+"Adquisición, venta, inversión y gestión de portafolio de propiedad "
+"comercial."
+
+msgid "Activities"
+msgstr "Actividades"
+
+msgid "All fields are required."
+msgstr "Todos los campos son obligatorios."
+
+msgid "All rights reserved."
+msgstr "Todos los derechos reservados."
+
+msgid "Annual Transaction Volume"
+msgstr "Volumen anual de operaciones"
+
+msgid "Apartment building elevation with repeating balconies"
+msgstr "Fachada de edificio de departamentos con balcones repetidos"
+
+msgid "Approach"
+msgstr "Enfoque"
+
+msgid "Asking about your message"
+msgstr "Consultas sobre su mensaje"
+
+msgid "Asset Management Approach"
+msgstr "Enfoque de gestión de activos"
+
+msgid "Asset acquisition"
+msgstr "Adquisición de activos"
+
+msgid "Asset management"
+msgstr "Gestión de activos"
+
+msgid ""
+"Asset management, as the company describes it today, is the ongoing "
+"oversight of property so that each asset can keep its place in the "
+"portfolio."
+msgstr ""
+"La gestión de activos, como la describe la empresa hoy, es la supervisión "
+"continua de la propiedad para que cada activo conserve su lugar en el "
+"portafolio."
+
+msgid "Asset performance monitoring"
+msgstr "Seguimiento del desempeño de activos"
+
+msgid ""
+"Assets under management are kept in view as a portfolio, not only as "
+"individual transactions."
+msgstr ""
+"Los activos bajo administración se mantienen a la vista como portafolio, no "
+"solo como operaciones individuales."
+
+msgid ""
+"Assets under the firm’s care are looked after as an ongoing responsibility, "
+"not only at the moment of purchase or sale."
+msgstr ""
+"Los activos bajo el cuidado de la firma se atienden como una responsabilidad"
+" continua, no solo en el momento de la compra o la venta."
+
+msgid "Back to home"
+msgstr "Volver al inicio"
+
+msgid "Breadcrumb"
+msgstr "Miga de pan"
+
+msgid "Business"
+msgstr "Negocios"
+
+msgid "Business philosophy"
+msgstr "Filosofía de negocio"
+
+msgid "Close"
+msgstr "Cerrar"
+
+msgid "Commercial Real Estate"
+msgstr "Bienes raíces comerciales"
+
+msgid "Commercial asset investments"
+msgstr "Inversiones en activos comerciales"
+
+msgid "Commercial assets may be sold as part of active portfolio management."
+msgstr ""
+"Los activos comerciales pueden venderse como parte de una gestión activa del"
+" portafolio."
+
+msgid ""
+"Commercial holdings are followed as part of the wider real estate portfolio."
+msgstr ""
+"Las tenencias comerciales se siguen como parte del portafolio inmobiliario "
+"más amplio."
+
+msgid "Commercial property acquisition"
+msgstr "Adquisición de propiedad comercial"
+
+msgid "Commercial property acquisition and sales."
+msgstr "Adquisición y venta de propiedades comerciales."
+
+msgid ""
+"Commercial property is acquired as an investment asset, considered for its "
+"place in the portfolio."
+msgstr ""
+"La propiedad comercial se adquiere como activo de inversión, considerando su"
+" lugar en el portafolio."
+
+msgid "Commercial property sales"
+msgstr "Venta de propiedad comercial"
+
+msgid "Company"
+msgstr "Empresa"
+
+msgid "Company at a Glance"
+msgstr "La empresa en cifras"
+
+msgid "Company headquarters"
+msgstr "Sede de la empresa"
+
+msgid "Company overview"
+msgstr "Panorama de la empresa"
+
+msgid "Concrete and glass architectural facade"
+msgstr "Fachada arquitectónica de concreto y cristal"
+
+msgid "Contact"
+msgstr "Contacto"
+
+msgid ""
+"Contact Grupo Lacaliar about real estate investment and asset management in "
+"Mexico."
+msgstr ""
+"Contacte a Grupo Lacaliar sobre inversión inmobiliaria y gestión de activos "
+"en México."
+
+msgid "Contact Our Team"
+msgstr "Contacte a nuestro equipo"
+
+msgid "Contact Us | Grupo Lacaliar"
+msgstr "Contáctenos | Grupo Lacaliar"
+
+msgid "Contact details on this site"
+msgstr "Datos de contacto en este sitio"
+
+msgid "Cookies"
+msgstr "Cookies"
+
+msgid "Core business activities"
+msgstr "Actividades principales"
+
+msgid "Count of properties owned or under management. Not a monetary amount."
+msgstr ""
+"Conteo de propiedades propias o bajo administración. No es un monto "
+"monetario."
+
+msgid "Count — not a monetary amount"
+msgstr "Conteo — no es un monto monetario"
+
+msgid "Counts are separate from money."
+msgstr "Los conteos son distintos del dinero."
+
+msgid "Creating Value Through Real Estate"
+msgstr "Crear valor a través de los bienes raíces"
+
+msgid ""
+"Day-to-day property management is coordinated so that ownership and "
+"operations stay aligned."
+msgstr ""
+"La administración cotidiana de la propiedad se coordina para que la "
+"propiedad y las operaciones permanezcan alineadas."
+
+msgid ""
+"Decisions on acquisition, sale, investment, and management are made with the"
+" asset in mind, and with the place that asset holds in the portfolio over "
+"time."
+msgstr ""
+"Las decisiones de adquisición, venta, inversión y administración se toman "
+"pensando en el activo y en el lugar que ocupa en el portafolio a lo largo "
+"del tiempo."
+
+msgid "Denominated in %(currency)s"
+msgstr "Denominado en %(currency)s"
+
+msgid "Details"
+msgstr "Detalles"
+
+msgid "Director"
+msgstr "Director"
+
+msgid "Director's Message"
+msgstr "Mensaje del director"
+
+msgid "Discover Our Company"
+msgstr "Conozca nuestra empresa"
+
+msgid ""
+"Each decision is weighed against the portfolio, not against a single "
+"transaction. The aim is a clear direction for what the firm buys, holds, and"
+" sells."
+msgstr ""
+"Cada decisión se evalúa frente al portafolio, no frente a una sola "
+"operación. El objetivo es una dirección clara sobre lo que la firma compra, "
+"mantiene y vende."
+
+msgid "Each monetary indicator is labeled with its currency (%(listed)s)."
+msgstr "Cada indicador monetario está etiquetado con su moneda (%(listed)s)."
+
+msgid "Editorial"
+msgstr "Editorial"
+
+msgid "Email"
+msgstr "Correo electrónico"
+
+msgid "Enter a name using letters, spaces, apostrophes, or hyphens."
+msgstr "Ingrese un nombre con letras, espacios, apóstrofos o guiones."
+
+msgid "Enter a phone number, including the country code if needed."
+msgstr ""
+"Ingrese un número telefónico, incluido el código de país si es necesario."
+
+msgid "Enter a subject."
+msgstr "Ingrese un asunto."
+
+msgid ""
+"Equity value attributable to the company after obligations. This is not "
+"gross asset value and it is not a formal valuation."
+msgstr ""
+"Valor patrimonial atribuible a la empresa después de obligaciones. No es el "
+"valor bruto de activos ni una valuación formal."
+
+msgid "Estimated Company Net Worth"
+msgstr "Patrimonio estimado de la empresa"
+
+msgid ""
+"Estimated company net worth is an equity figure. It is what remains after "
+"obligations."
+msgstr ""
+"El patrimonio estimado de la empresa es una cifra de capital. Es lo que "
+"permanece después de las obligaciones."
+
+msgid "Financial profile"
+msgstr "Perfil financiero"
+
+msgid ""
+"Four practices cover the firm’s work across residential and commercial real "
+"estate."
+msgstr ""
+"Cuatro prácticas cubren el trabajo de la firma en bienes raíces "
+"residenciales y comerciales."
+
+msgid "Glass office tower photographed from street level"
+msgstr "Torre de oficinas de cristal fotografiada desde la calle"
+
+msgid "Glass-walled corridor in a commercial office"
+msgstr "Pasillo con muros de cristal en una oficina comercial"
+
+msgid "Gross asset value"
+msgstr "Valor bruto de activos"
+
+msgid ""
+"Gross value of assets associated with the company, before netting "
+"liabilities. Distinct from company net worth."
+msgstr ""
+"Valor bruto de los activos asociados a la empresa, antes de descontar "
+"pasivos. Distinto del patrimonio neto."
+
+msgid ""
+"Grupo Lacaliar buys, sells, invests in, and manages residential and "
+"commercial real estate assets."
+msgstr ""
+"Grupo Lacaliar compra, vende, invierte y administra activos inmobiliarios "
+"residenciales y comerciales."
+
+msgid ""
+"Grupo Lacaliar is a Mexico-based company dedicated to real estate investment"
+" and asset management, focused on residential and commercial property."
+msgstr ""
+"Grupo Lacaliar es una empresa con sede en México dedicada a la inversión "
+"inmobiliaria y la gestión de activos, enfocada en propiedades residenciales "
+"y comerciales."
+
+msgid ""
+"Grupo Lacaliar is a Mexico-based real estate investment and asset management"
+" company focused on residential and commercial property."
+msgstr ""
+"Grupo Lacaliar es una empresa mexicana de inversión inmobiliaria y gestión "
+"de activos enfocada en propiedades residenciales y comerciales."
+
+msgid ""
+"Grupo Lacaliar is a Mexico-based real estate investment and asset management"
+" organization. The firm acquires, sells, invests in, and manages residential"
+" and commercial property, with the purpose of creating long-term value in "
+"the assets under its care."
+msgstr ""
+"Grupo Lacaliar es una organización mexicana de inversión inmobiliaria y "
+"gestión de activos. La firma adquiere, vende, invierte y administra "
+"propiedades residenciales y comerciales, con el propósito de crear valor a "
+"largo plazo en los activos a su cargo."
+
+msgid "Grupo Lacaliar is based in Mexico."
+msgstr "Grupo Lacaliar tiene su sede en México."
+
+msgid ""
+"Grupo Lacaliar is dedicated to real estate investment and asset management, "
+"focusing on residential and commercial properties across Mexico."
+msgstr ""
+"Grupo Lacaliar se dedica a la inversión inmobiliaria y a la gestión de "
+"activos, con enfoque en propiedades residenciales y comerciales en todo "
+"México."
+
+msgid "Grupo Lacaliar | Real Estate Investment & Asset Management"
+msgstr "Grupo Lacaliar | Inversión inmobiliaria y gestión de activos"
+
+msgid ""
+"Grupo Lacaliar’s work follows a small number of disciplines: choosing assets"
+" with care, managing them responsibly, and holding a long view of "
+"residential and commercial property."
+msgstr ""
+"El trabajo de Grupo Lacaliar sigue un conjunto reducido de disciplinas: "
+"elegir activos con cuidado, administrarlos con responsabilidad y mantener "
+"una visión de largo plazo sobre la propiedad residencial y comercial."
+
+msgid ""
+"He directs the firm’s real estate investment and asset management work in "
+"Mexico, across residential and commercial property."
+msgstr ""
+"Dirige el trabajo de inversión inmobiliaria y gestión de activos de la firma"
+" en México, en propiedades residenciales y comerciales."
+
+msgid "Home"
+msgstr "Inicio"
+
+msgid ""
+"How Grupo Lacaliar approaches acquisition, asset management, residential and"
+" commercial investment, and long-term value."
+msgstr ""
+"Cómo Grupo Lacaliar aborda la adquisición, la gestión de activos, la "
+"inversión residencial y comercial y el valor a largo plazo."
+
+msgid "How Grupo Lacaliar handles information submitted through this website."
+msgstr ""
+"Cómo Grupo Lacaliar maneja la información enviada a través de este sitio "
+"web."
+
+msgid "How can we help?"
+msgstr "¿Cómo podemos ayudarle?"
+
+msgid "How it is used"
+msgstr "Cómo se utiliza"
+
+msgid "How messages sent through this website are handled."
+msgstr "Cómo se manejan los mensajes enviados a través de este sitio web."
+
+msgid "Information you submit"
+msgstr "Información que usted envía"
+
+msgid "Investment"
+msgstr "Inversión"
+
+msgid "Investment Portfolio"
+msgstr "Portafolio de inversión"
+
+msgid "Investment approach"
+msgstr "Enfoque de inversión"
+
+msgid ""
+"Investment covers both residential and commercial property, held as one "
+"practice rather than as separate businesses."
+msgstr ""
+"La inversión abarca propiedad residencial y comercial, mantenida como una "
+"sola práctica y no como negocios separados."
+
+msgid "Investment opportunities"
+msgstr "Oportunidades de inversión"
+
+msgid "Investment opportunity evaluation"
+msgstr "Evaluación de oportunidades de inversión"
+
+msgid "Investment strategy"
+msgstr "Estrategia de inversión"
+
+msgid "Language"
+msgstr "Idioma"
+
+msgid "Lasting Value."
+msgstr "Valor duradero."
+
+msgid "Leadership"
+msgstr "Liderazgo"
+
+msgid "Leadership & Vision"
+msgstr "Liderazgo y visión"
+
+msgid "Leadership & Vision | Grupo Lacaliar"
+msgstr "Liderazgo y visión | Grupo Lacaliar"
+
+msgid ""
+"Leadership at Grupo Lacaliar: how ownership directs investment and asset "
+"management across residential and commercial property."
+msgstr ""
+"Liderazgo en Grupo Lacaliar: cómo la propiedad dirige la inversión y la "
+"gestión de activos en propiedad residencial y comercial."
+
+msgid "Leadership-Driven Strategy"
+msgstr "Estrategia impulsada por el liderazgo"
+
+msgid "Legal"
+msgstr "Legal"
+
+msgid "Let's Build Opportunities Together"
+msgstr "Construyamos oportunidades juntos"
+
+msgid "Location"
+msgstr "Ubicación"
+
+msgid "Long-Term Perspective"
+msgstr "Perspectiva de largo plazo"
+
+msgid "Long-term asset value optimization"
+msgstr "Optimización del valor de activos a largo plazo"
+
+msgid "Long-term value creation"
+msgstr "Creación de valor a largo plazo"
+
+msgid "Management"
+msgstr "Administración"
+
+msgid "Management is aimed at protecting and improving asset value over time."
+msgstr ""
+"La administración busca proteger y mejorar el valor del activo con el "
+"tiempo."
+
+msgid "Management's Message"
+msgstr "Mensaje de la administración"
+
+msgid "Menu"
+msgstr "Menú"
+
+msgid "Message"
+msgstr "Mensaje"
+
+msgid "Messages"
+msgstr "Mensajes"
+
+msgid ""
+"Messages are used to respond to the inquiry they contain. This site does not"
+" sell that information, and it does not include advertising or analytics "
+"tools."
+msgstr ""
+"Los mensajes se usan para responder a la consulta que contienen. Este sitio "
+"no vende esa información y no incluye publicidad ni herramientas de "
+"analítica."
+
+msgid "Messages from Our Leadership"
+msgstr "Mensajes de nuestro liderazgo"
+
+msgid "Mobile"
+msgstr "Móvil"
+
+msgid "Modern residential facade with a covered entrance"
+msgstr "Fachada residencial moderna con entrada cubierta"
+
+msgid "Monetary indicators are denominated in %(currency)s."
+msgstr "Los indicadores monetarios se denominan en %(currency)s."
+
+msgid "Monetary indicators are labeled USD or MXN."
+msgstr "Los indicadores monetarios se etiquetan en USD o MXN."
+
+msgid "Name"
+msgstr "Nombre"
+
+msgid "Navigation"
+msgstr "Navegación"
+
+msgid "Net worth"
+msgstr "Patrimonio neto"
+
+msgid ""
+"No director is named here. Name, designation, and statement will be added "
+"when they are confirmed."
+msgstr ""
+"Aquí no se nombra a ningún director. El nombre, el cargo y la declaración se"
+" agregarán cuando estén confirmados."
+
+msgid ""
+"No management personnel are named here. Names and statements will be added "
+"when they are confirmed."
+msgstr ""
+"Aquí no se nombra personal de administración. Los nombres y las "
+"declaraciones se agregarán cuando estén confirmados."
+
+msgid "Open menu"
+msgstr "Abrir menú"
+
+msgid "Open-plan residential interior with a living area and kitchen"
+msgstr "Interior residencial de planta abierta con sala y cocina"
+
+msgid ""
+"Opportunities are evaluated for fit with the portfolio and for the firm’s "
+"ability to manage the asset."
+msgstr ""
+"Las oportunidades se evalúan por su encaje con el portafolio y por la "
+"capacidad de la firma para administrar el activo."
+
+msgid "Our Approach | Grupo Lacaliar"
+msgstr "Nuestro enfoque | Grupo Lacaliar"
+
+msgid "Our Business & Services"
+msgstr "Nuestros negocios y servicios"
+
+msgid "Our Business & Services | Grupo Lacaliar"
+msgstr "Nuestros negocios y servicios | Grupo Lacaliar"
+
+msgid ""
+"Oversight of property assets so that condition, performance, and long-term "
+"value stay in view."
+msgstr ""
+"Supervisión de activos inmobiliarios para que la condición, el desempeño y "
+"el valor a largo plazo permanezcan a la vista."
+
+msgid ""
+"Oversight, coordination, and portfolio discipline are the management "
+"standard the company describes for its assets."
+msgstr ""
+"La supervisión, la coordinación y la disciplina de portafolio son el "
+"estándar de administración que la empresa describe para sus activos."
+
+msgid "Overview"
+msgstr "Panorama"
+
+msgid "Owner"
+msgstr "Propietario"
+
+msgid "Owner's Message"
+msgstr "Mensaje del propietario"
+
+msgid "Owner, Grupo Lacaliar"
+msgstr "Propietario, Grupo Lacaliar"
+
+msgid ""
+"Ownership and direction of the firm’s investment and asset management work."
+msgstr ""
+"Propiedad y dirección del trabajo de inversión y gestión de activos de la "
+"firma."
+
+msgid ""
+"Ownership is paired with management, so assets remain under active oversight"
+" after they are acquired."
+msgstr ""
+"La propiedad se acompaña de administración, de modo que los activos "
+"permanecen bajo supervisión activa después de adquirirse."
+
+msgid "Page not found"
+msgstr "Página no encontrada"
+
+msgid ""
+"Partners and investors will find that position in the work itself: what is "
+"acquired, how it is held, and how it is looked after."
+msgstr ""
+"Socios e inversionistas encontrarán esa posición en el trabajo mismo: lo que"
+" se adquiere, cómo se mantiene y cómo se cuida."
+
+msgid "Philosophy"
+msgstr "Filosofía"
+
+msgid "Phone"
+msgstr "Teléfono"
+
+msgid "Placeholder. This is not an approved personal statement."
+msgstr "Texto provisional. Esta no es una declaración personal aprobada."
+
+msgid "Please correct the following."
+msgstr "Corrija lo siguiente."
+
+msgid "Portfolio development"
+msgstr "Desarrollo del portafolio"
+
+msgid "Portfolio management"
+msgstr "Gestión de portafolio"
+
+msgid "Primary"
+msgstr "Principal"
+
+msgid "Privacy Policy"
+msgstr "Aviso de privacidad"
+
+msgid "Privacy Policy | Grupo Lacaliar"
+msgstr "Aviso de privacidad | Grupo Lacaliar"
+
+msgid "Professional management"
+msgstr "Administración profesional"
+
+msgid "Property Asset Management"
+msgstr "Gestión de activos inmobiliarios"
+
+msgid "Property asset management."
+msgstr "Gestión de activos inmobiliarios."
+
+msgid ""
+"Property is acquired against a purpose in the portfolio, whether the asset "
+"is residential or commercial."
+msgstr ""
+"La propiedad se adquiere con un propósito en el portafolio, ya sea "
+"residencial o comercial."
+
+msgid "Property management coordination"
+msgstr "Coordinación de la administración de propiedades"
+
+msgid "Property portfolio oversight"
+msgstr "Supervisión del portafolio inmobiliario"
+
+msgid ""
+"Property under the firm’s care stays in view after it is acquired. Oversight"
+" and coordination are how each asset keeps its place in the portfolio."
+msgstr ""
+"La propiedad bajo el cuidado de la firma permanece a la vista después de "
+"adquirirse. La supervisión y la coordinación son la forma en que cada activo"
+" mantiene su lugar en el portafolio."
+
+msgid "Reach the team"
+msgstr "Comuníquese con el equipo"
+
+msgid "Read the company profile"
+msgstr "Lea el perfil de la empresa"
+
+msgid "Read the leadership page"
+msgstr "Lea la página de liderazgo"
+
+msgid "Real Estate"
+msgstr "Bienes raíces"
+
+msgid "Real Estate Investment"
+msgstr "Inversión inmobiliaria"
+
+msgid "Real Estate Investment & Asset Management"
+msgstr "Inversión inmobiliaria y gestión de activos"
+
+msgid "Real Estate Portfolio Value"
+msgstr "Valor del portafolio inmobiliario"
+
+msgid "Real estate investment."
+msgstr "Inversión inmobiliaria."
+
+msgid ""
+"Real estate is treated as a long-term asset. Decisions to buy, sell, invest,"
+" or manage are weighed for the quality of the property and for the role it "
+"can play in the portfolio over time."
+msgstr ""
+"Los bienes raíces se tratan como un activo a largo plazo. Las decisiones de "
+"comprar, vender, invertir o administrar se evalúan por la calidad de la "
+"propiedad y por el papel que puede desempeñar en el portafolio con el "
+"tiempo."
+
+msgid "Real estate portfolio management."
+msgstr "Gestión de portafolio inmobiliario."
+
+msgid "Residential & Commercial Expertise"
+msgstr "Experiencia residencial y comercial"
+
+msgid "Residential Real Estate"
+msgstr "Bienes raíces residenciales"
+
+msgid "Residential and commercial investment"
+msgstr "Inversión residencial y comercial"
+
+msgid ""
+"Residential assets may be sold when a sale is the right step for the "
+"portfolio."
+msgstr ""
+"Los activos residenciales pueden venderse cuando la venta es el paso "
+"adecuado para el portafolio."
+
+msgid ""
+"Residential assets under the firm’s care are managed for their condition, "
+"their role, and their long-term value."
+msgstr ""
+"Los activos residenciales bajo el cuidado de la firma se administran por su "
+"condición, su función y su valor a largo plazo."
+
+msgid "Residential property acquisition"
+msgstr "Adquisición de propiedad residencial"
+
+msgid "Residential property acquisition and sales."
+msgstr "Adquisición y venta de propiedades residenciales."
+
+msgid ""
+"Residential property is acquired when it fits the firm’s investment and "
+"portfolio plans."
+msgstr ""
+"La propiedad residencial se adquiere cuando encaja en los planes de "
+"inversión y de portafolio de la firma."
+
+msgid ""
+"Residential property is reviewed as a medium for investment and discussed "
+"directly with the relevant parties."
+msgstr ""
+"La propiedad residencial se revisa como medio de inversión y se discute "
+"directamente con las partes relevantes."
+
+msgid "Residential property sales"
+msgstr "Venta de propiedad residencial"
+
+msgid ""
+"Residential real estate, commercial real estate, property asset management, "
+"and real estate investment at Grupo Lacaliar."
+msgstr ""
+"Bienes raíces residenciales, bienes raíces comerciales, gestión de activos "
+"inmobiliarios e inversión inmobiliaria en Grupo Lacaliar."
+
+msgid "Responsible asset management"
+msgstr "Gestión responsable de activos"
+
+msgid "Send a message"
+msgstr "Enviar un mensaje"
+
+msgid "Send a message to the team."
+msgstr "Envíe un mensaje al equipo."
+
+msgid "Send message"
+msgstr "Enviar mensaje"
+
+msgid "Services"
+msgstr "Servicios"
+
+msgid ""
+"Short notes on ownership, direction, and the care of the firm’s assets."
+msgstr ""
+"Notas breves sobre la propiedad, la dirección y el cuidado de los activos de"
+" la firma."
+
+msgid "Skip to content"
+msgstr "Saltar al contenido"
+
+msgid "Strategic Investment Focus"
+msgstr "Enfoque de inversión estratégica"
+
+msgid "Strategic Real Estate Investments."
+msgstr "Inversiones inmobiliarias estratégicas."
+
+msgid "Strategic Real Estate Investments. Lasting Value."
+msgstr "Inversiones inmobiliarias estratégicas. Valor duradero."
+
+msgid "Strategic property acquisition"
+msgstr "Adquisición estratégica de propiedades"
+
+msgid ""
+"Strategy follows ownership: what the firm acquires, what it holds, and how "
+"those assets are managed over time."
+msgstr ""
+"La estrategia sigue a la propiedad: lo que la firma adquiere, lo que "
+"mantiene y cómo se administran esos activos con el tiempo."
+
+msgid ""
+"Strategy is the choice of which residential and commercial assets belong in "
+"the portfolio, and for how long."
+msgstr ""
+"La estrategia es la elección de qué activos residenciales y comerciales "
+"pertenecen al portafolio, y por cuánto tiempo."
+
+msgid "Subject"
+msgstr "Asunto"
+
+msgid "Thank you. Your message has been received."
+msgstr "Gracias. Su mensaje ha sido recibido."
+
+msgid "The address may be out of date, or the page may have been moved."
+msgstr ""
+"La dirección puede estar desactualizada, o la página puede haberse movido."
+
+msgid "The aim is value that can be sustained in the asset."
+msgstr "El objetivo es un valor que pueda sostenerse en el activo."
+
+msgid ""
+"The company can be reached at <a href=\"mailto:%(email)s\">%(email)s</a>. "
+"The office is in %(location)s."
+msgstr ""
+"Puede contactar a la empresa en <a href=\"mailto:%(email)s\">%(email)s</a>. "
+"La oficina está en %(location)s."
+
+msgid ""
+"The company is based in %(location)s and works in %(industry)s as a "
+"%(business_type)s practice."
+msgstr ""
+"La empresa tiene su sede en %(location)s y trabaja en %(industry)s como una "
+"práctica de %(business_type)s."
+
+msgid ""
+"The contact form collects your name, email address, phone number, subject, "
+"and message. Those details are stored in the website database so the message"
+" can be read and answered."
+msgstr ""
+"El formulario de contacto recopila su nombre, correo electrónico, teléfono, "
+"asunto y mensaje. Esos datos se almacenan en la base de datos del sitio para"
+" que el mensaje pueda leerse y responderse."
+
+msgid ""
+"The director’s message will cover strategic direction, business objectives, "
+"and the company’s view of growth. Nothing is published as that message until"
+" a named director and an approved text are in place."
+msgstr ""
+"El mensaje del director cubrirá la dirección estratégica, los objetivos de "
+"negocio y la visión de crecimiento de la empresa. Nada se publica como ese "
+"mensaje hasta que haya un director nombrado y un texto aprobado."
+
+msgid ""
+"The emphasis is on value that can last, rather than on transaction volume "
+"for its own sake."
+msgstr ""
+"El énfasis está en un valor que pueda durar, más que en el volumen de "
+"operaciones por sí mismo."
+
+msgid "The firm"
+msgstr "La firma"
+
+msgid ""
+"The firm considers residential and commercial property for acquisition, "
+"sale, and investment. An opportunity is reviewed for how it fits the "
+"portfolio and how it can be looked after."
+msgstr ""
+"La firma considera propiedades residenciales y comerciales para adquisición,"
+" venta e inversión. Cada oportunidad se revisa por su encaje en el "
+"portafolio y por la forma en que puede cuidarse."
+
+msgid ""
+"The firm follows how assets are performing against the purpose set for them."
+msgstr ""
+"La firma da seguimiento al desempeño de los activos frente al propósito "
+"definido para ellos."
+
+msgid ""
+"The firm invests in commercial property alongside its residential activity."
+msgstr ""
+"La firma invierte en propiedad comercial junto con su actividad residencial."
+
+msgid ""
+"The firm invests in residential and commercial real estate and manages those"
+" assets with a long view of value."
+msgstr ""
+"La firma invierte en bienes raíces residenciales y comerciales y administra "
+"esos activos con una visión de valor a largo plazo."
+
+msgid ""
+"The firm is organized around investment, asset management, and a long-term "
+"view of residential and commercial property."
+msgstr ""
+"La firma se organiza en torno a la inversión, la gestión de activos y una "
+"visión de largo plazo sobre la propiedad residencial y comercial."
+
+msgid ""
+"The firm’s position is a focus on real estate investment and asset "
+"management for residential and commercial property in Mexico, with attention"
+" to long-term value."
+msgstr ""
+"La posición de la firma es un enfoque en la inversión inmobiliaria y la "
+"gestión de activos para propiedades residenciales y comerciales en México, "
+"con atención al valor a largo plazo."
+
+msgid ""
+"The management message will describe how the firm approaches operations, "
+"asset management, and relationships with clients and partners. It is "
+"withheld until the people and the wording are confirmed."
+msgstr ""
+"El mensaje de la administración describirá cómo la firma aborda las "
+"operaciones, la gestión de activos y las relaciones con clientes y socios. "
+"Se reserva hasta que las personas y el texto estén confirmados."
+
+msgid ""
+"The objectives already stated for the firm are to acquire, sell, invest in, "
+"and manage residential and commercial real estate assets."
+msgstr ""
+"Los objetivos ya planteados para la firma son adquirir, vender, invertir y "
+"administrar activos inmobiliarios residenciales y comerciales."
+
+msgid "The page you requested is not on the Grupo Lacaliar website."
+msgstr "La página que solicitó no está en el sitio web de Grupo Lacaliar."
+
+msgid ""
+"The portfolio takes shape over time through acquisition, holding, and sale "
+"of real estate assets."
+msgstr ""
+"El portafolio toma forma con el tiempo mediante la adquisición, tenencia y "
+"venta de activos inmobiliarios."
+
+msgid ""
+"The practice covers residential and commercial property: acquisition, sale, "
+"investment, and management of both."
+msgstr ""
+"La práctica abarca propiedad residencial y comercial: adquisición, venta, "
+"inversión y administración de ambas."
+
+msgid ""
+"The site uses a cookie only where needed to protect the contact form from "
+"cross-site requests. It does not set marketing cookies."
+msgstr ""
+"El sitio usa una cookie solo cuando es necesario para proteger el formulario"
+" de contacto de solicitudes entre sitios. No establece cookies de marketing."
+
+msgid ""
+"The work is concentrated on investing in real estate assets, including the "
+"decision to buy, hold, or sell."
+msgstr ""
+"El trabajo se concentra en invertir en activos inmobiliarios, incluida la "
+"decisión de comprar, mantener o vender."
+
+msgid ""
+"This notice describes how this website handles information. It is not a "
+"substitute for a review by the company’s counsel before publication."
+msgstr ""
+"Este aviso describe cómo este sitio web maneja la información. No sustituye "
+"una revisión por el consejo legal de la empresa antes de su publicación."
+
+msgid ""
+"To ask about a message you sent, use the <a href=\"%(contact_url)s\">contact"
+" form</a> and include enough detail for the message to be identified."
+msgstr ""
+"Para preguntar por un mensaje que envió, use el <a "
+"href=\"%(contact_url)s\">formulario de contacto</a> e incluya suficiente "
+"detalle para identificar el mensaje."
+
+msgid "Total Asset Value"
+msgstr "Valor total de activos"
+
+msgid "Total Properties Owned or Managed"
+msgstr "Total de propiedades propias o administradas"
+
+msgid ""
+"Total asset value is a gross figure. It is not net worth, and it is not a "
+"valuation opinion on the company."
+msgstr ""
+"El valor total de activos es una cifra bruta. No es patrimonio neto ni una "
+"opinión de valuación sobre la empresa."
+
+msgid "Use digits and standard phone characters only."
+msgstr "Use solo dígitos y caracteres telefónicos estándar."
+
+msgid ""
+"Value of acquisitions and sales across a reporting year. A measure of "
+"activity, not a balance-sheet total."
+msgstr ""
+"Valor de adquisiciones y ventas en un año de reporte. Es una medida de "
+"actividad, no un total de balance."
+
+msgid ""
+"Value of the investment portfolio. Separate from estimated net worth and "
+"from gross asset value."
+msgstr ""
+"Valor del portafolio de inversión. Separado del patrimonio estimado y del "
+"valor bruto de activos."
+
+msgid ""
+"Value of the residential and commercial property portfolio. A property "
+"figure, not a valuation of the company."
+msgstr ""
+"Valor del portafolio de propiedades residenciales y comerciales. Es una "
+"cifra inmobiliaria, no una valuación de la empresa."
+
+msgid "View this practice"
+msgstr "Ver esta práctica"
+
+msgid ""
+"We invest in residential and commercial property in Mexico and hold those "
+"assets for lasting value. Acquisition, sale, investment, and management are "
+"one practice."
+msgstr ""
+"Invertimos en propiedades residenciales y comerciales en México y mantenemos"
+" esos activos por su valor duradero. Adquisición, venta, inversión y "
+"administración son una sola práctica."
+
+msgid "Website"
+msgstr "Sitio web"
+
+msgid "Who we are"
+msgstr "Quiénes somos"
+
+msgid "Why Grupo Lacaliar"
+msgstr "Por qué Grupo Lacaliar"
+
+msgid ""
+"Write to Grupo Lacaliar about real estate investment, asset management, or a"
+" residential or commercial property matter."
+msgstr ""
+"Escriba a Grupo Lacaliar sobre inversión inmobiliaria, gestión de activos o "
+"un asunto de propiedad residencial o comercial."
+
+msgid "Your message"
+msgstr "Su mensaje"
+
+msgid "Your name"
+msgstr "Su nombre"
+
+msgid "home"
+msgstr "inicio"

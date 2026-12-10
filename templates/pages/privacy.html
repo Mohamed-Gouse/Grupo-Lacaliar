@@ -1,40 +1,43 @@
 {% extends "base.html" %}
+{% load i18n %}
 
 {% block content %}
   <section class="section page-offset bg-ivory">
     <div class="container-page">
-      {% include "components/breadcrumb.html" with label="Privacy Policy" %}
-      <p class="kicker">Legal</p>
-      <h1 class="mt-5 text-5xl text-navy md:text-7xl">Privacy Policy</h1>
-      <p class="measure mt-6 text-lg text-muted">This notice describes how this website handles information. It is not a substitute for a review by the company’s counsel before publication.</p>
+      {% trans "Privacy Policy" as privacy_label %}
+      {% include "components/breadcrumb.html" with label=privacy_label %}
+      <p class="kicker">{% trans "Legal" %}</p>
+      <h1 class="mt-5 text-5xl text-navy md:text-7xl">{% trans "Privacy Policy" %}</h1>
+      <p class="measure mt-6 text-lg text-muted">{% trans "This notice describes how this website handles information. It is not a substitute for a review by the company’s counsel before publication." %}</p>
     </div>
   </section>
 
   <section class="section bg-white prose-links">
     <div class="container-page max-w-3xl space-y-12">
       <article>
-        <h2 class="text-3xl text-navy">Who we are</h2>
-        <p>{{ company.name }} is a real estate investment and asset management company based in {{ company.location }}. This website presents the firm.</p>
+        <h2 class="text-3xl text-navy">{% trans "Who we are" %}</h2>
+        <p>{% blocktrans with name=company.name location=company.location %}{{ name }} is a real estate investment and asset management company based in {{ location }}.{% endblocktrans %}</p>
       </article>
       <article>
-        <h2 class="text-3xl text-navy">Information you submit</h2>
-        <p>The contact form collects your name, email address, phone number, subject, and message. Those details are stored in the website database so the message can be read and answered.</p>
+        <h2 class="text-3xl text-navy">{% trans "Information you submit" %}</h2>
+        <p>{% trans "The contact form collects your name, email address, phone number, subject, and message. Those details are stored in the website database so the message can be read and answered." %}</p>
       </article>
       <article>
-        <h2 class="text-3xl text-navy">How it is used</h2>
-        <p>Messages are used to respond to the inquiry they contain. This site does not sell that information, and it does not include advertising or analytics tools.</p>
+        <h2 class="text-3xl text-navy">{% trans "How it is used" %}</h2>
+        <p>{% trans "Messages are used to respond to the inquiry they contain. This site does not sell that information, and it does not include advertising or analytics tools." %}</p>
       </article>
       <article>
-        <h2 class="text-3xl text-navy">Cookies</h2>
-        <p>The site uses a cookie only where needed to protect the contact form from cross-site requests. It does not set marketing cookies.</p>
+        <h2 class="text-3xl text-navy">{% trans "Cookies" %}</h2>
+        <p>{% trans "The site uses a cookie only where needed to protect the contact form from cross-site requests. It does not set marketing cookies." %}</p>
       </article>
       <article>
-        <h2 class="text-3xl text-navy">Contact details on this site</h2>
-        <p>The company can be reached at <a href="mailto:{{ contact.email }}">{{ contact.email }}</a>. The office is in {{ company.location }}.</p>
+        <h2 class="text-3xl text-navy">{% trans "Contact details on this site" %}</h2>
+        <p>{% blocktrans with email=contact.email location=company.location %}The company can be reached at <a href="mailto:{{ email }}">{{ email }}</a>. The office is in {{ location }}.{% endblocktrans %}</p>
       </article>
       <article>
-        <h2 class="text-3xl text-navy">Asking about your message</h2>
-        <p>To ask about a message you sent, use the <a href="{% url 'contact' %}">contact form</a> and include enough detail for the message to be identified.</p>
+        <h2 class="text-3xl text-navy">{% trans "Asking about your message" %}</h2>
+        {% url 'contact' as contact_url %}
+        <p>{% blocktrans %}To ask about a message you sent, use the <a href="{{ contact_url }}">contact form</a> and include enough detail for the message to be identified.{% endblocktrans %}</p>
       </article>
     </div>
   </section>

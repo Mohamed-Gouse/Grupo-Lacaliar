@@ -44,7 +44,8 @@ class SiteContentTests(TestCase):
 
     def test_business_is_not_a_listing_site(self):
         response = self.client.get("/business/")
-        self.assertContains(response, "does not list properties")
+        self.assertContains(response, "buys, sells, invests in, and manages")
+        self.assertNotContains(response, "does not list properties")
         self.assertNotContains(response, "bedrooms")
 
     def test_contact_page_shows_the_address_and_email(self):
@@ -119,6 +120,30 @@ class SiteContentTests(TestCase):
     def test_unknown_page(self):
         response = self.client.get("/not-a-page/")
         self.assertContains(response, "Page not found", status_code=404)
+
+
+class LanguageSwitcherTests(TestCase):
+    def test_default_language_is_english(self):
+        response = self.client.get("/")
+        self.assertContains(response, "Strategic Real Estate Investments.")
+        self.assertContains(response, "Lasting Value.")
+        self.assertNotContains(response, "Inversiones inmobiliarias estratégicas.")
+
+    def test_set_language_to_spanish_persists_across_navigation(self):
+        switch = self.client.post(
+            "/i18n/setlang/",
+            {"language": "es", "next": "/"},
+        )
+        self.assertEqual(switch.status_code, 302)
+
+        home = self.client.get("/")
+        self.assertContains(home, "Inversiones inmobiliarias estratégicas.")
+        self.assertContains(home, "Valor duradero.")
+        self.assertNotContains(home, "Strategic Real Estate Investments.")
+
+        company = self.client.get("/company/")
+        self.assertContains(company, "Acerca de Grupo Lacaliar")
+        self.assertContains(company, "Patrimonio neto")
 
 
 class CanonicalHostRedirectTests(TestCase):

@@ -1,6 +1,7 @@
-<nav class="breadcrumb{% if tone == 'light' %} breadcrumb-light{% endif %}" aria-label="Breadcrumb">
+{% load i18n %}
+<nav class="breadcrumb{% if tone == 'light' %} breadcrumb-light{% endif %}" aria-label="{% trans 'Breadcrumb' %}">
   <ol>
-    <li><a href="{% url 'home' %}">Home</a></li>
+    <li><a href="{% url 'home' %}">{% trans "Home" %}</a></li>
     <li aria-hidden="true">/</li>
     <li aria-current="page">{{ label }}</li>
   </ol>

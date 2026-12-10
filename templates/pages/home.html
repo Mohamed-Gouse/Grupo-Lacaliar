@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% load static website_tags %}
+{% load i18n static website_tags %}
 
 {% block extra_head %}
   <link rel="preload" as="image" href="{% static images.hero.src %}" fetchpriority="high">
@@ -26,13 +26,13 @@
     <div class="container-page relative z-10 w-full pb-16 pt-28 md:pb-24 md:pt-32">
       <p class="kicker kicker-light" data-hero>Grupo Lacaliar · Mexico</p>
       <h1 class="mt-8 max-w-4xl text-[clamp(2.75rem,5.4vw,5.25rem)] leading-[0.98] text-ivory" data-hero>
-        <span class="block">Strategic Real Estate Investments.</span>
-        <span class="block">Lasting Value.</span>
+        <span class="block">{% trans "Strategic Real Estate Investments." %}</span>
+        <span class="block">{% trans "Lasting Value." %}</span>
       </h1>
       <p class="mt-8 max-w-xl text-lg leading-relaxed text-ivory" data-hero>{{ page.lede }}</p>
       <div class="mt-10 flex flex-col gap-4 sm:flex-row" data-hero>
-        <a class="btn btn-light" href="{% url 'company' %}">Discover Our Company</a>
-        <a class="btn btn-ghost" href="{% url 'contact' %}">Contact Our Team</a>
+        <a class="btn btn-light" href="{% url 'company' %}">{% trans "Discover Our Company" %}</a>
+        <a class="btn btn-ghost" href="{% url 'contact' %}">{% trans "Contact Our Team" %}</a>
       </div>
     </div>
   </section>
@@ -40,7 +40,7 @@
   <section class="section bg-white" id="overview" aria-labelledby="overview-heading">
     <div class="container-page grid items-center gap-14 lg:grid-cols-12">
       <div class="lg:col-span-6" data-reveal>
-        <p class="kicker">Company</p>
+        <p class="kicker">{% trans "Company" %}</p>
         <h2 id="overview-heading" class="mt-5 text-4xl text-navy md:text-6xl">{{ overview.heading }}</h2>
         <p class="measure mt-6 text-lg leading-relaxed">{{ overview.intro }}</p>
         <ul class="mt-8 space-y-3 pl-0">
@@ -52,7 +52,7 @@
           {% endfor %}
         </ul>
         <a class="link-arrow mt-8" href="{% url 'company' %}">
-          Read the company profile
+          {% trans "Read the company profile" %}
           {% include "components/icon.html" with name="arrow" %}
         </a>
       </div>
@@ -78,9 +78,9 @@
   <section class="section bg-white" id="business" aria-labelledby="services-heading">
     <div class="container-page">
       <div data-reveal>
-        <p class="kicker">Business</p>
-        <h2 id="services-heading" class="mt-5 max-w-3xl text-4xl text-navy md:text-6xl">Our Business &amp; Services</h2>
-        <p class="mt-6 max-w-2xl text-lg leading-relaxed text-muted">Four practices cover the firm’s work. Properties are not listed or searched on this website.</p>
+        <p class="kicker">{% trans "Business" %}</p>
+        <h2 id="services-heading" class="mt-5 max-w-3xl text-4xl text-navy md:text-6xl">{% trans "Our Business & Services" %}</h2>
+        <p class="mt-6 max-w-2xl text-lg leading-relaxed text-muted">{% trans "Four practices cover the firm’s work across residential and commercial real estate." %}</p>
       </div>
       <div class="mt-14 grid gap-8 md:grid-cols-2">
         {% for service in services %}
@@ -107,7 +107,7 @@
                   {% endfor %}
                 </ul>
                 <a class="link-arrow mt-6" href="{% url 'business' %}#{{ service.id }}">
-                  View this practice
+                  {% trans "View this practice" %}
                   {% include "components/icon.html" with name="arrow" %}
                 </a>
               </div>
@@ -121,13 +121,13 @@
   <section class="section bg-ivory" id="messages" aria-labelledby="messages-heading">
     <div class="container-page">
       <div data-reveal>
-        <p class="kicker">Editorial</p>
-        <h2 id="messages-heading" class="mt-5 text-4xl text-navy md:text-6xl">Messages from Our Leadership</h2>
-        <p class="mt-6 max-w-2xl leading-relaxed text-muted">Short notes on ownership, direction, and the care of the firm’s assets.</p>
+        <p class="kicker">{% trans "Editorial" %}</p>
+        <h2 id="messages-heading" class="mt-5 text-4xl text-navy md:text-6xl">{% trans "Messages from Our Leadership" %}</h2>
+        <p class="mt-6 max-w-2xl leading-relaxed text-muted">{% trans "Short notes on ownership, direction, and the care of the firm’s assets." %}</p>
       </div>
       {% include "components/message_cards.html" %}
       <a class="link-arrow mt-10" href="{% url 'leadership' %}">
-        Read the leadership page
+        {% trans "Read the leadership page" %}
         {% include "components/icon.html" with name="arrow" %}
       </a>
     </div>
@@ -136,7 +136,7 @@
   <section class="section bg-white" id="approach" aria-labelledby="approach-heading">
     <div class="container-page">
       <div data-reveal>
-        <p class="kicker">Approach</p>
+        <p class="kicker">{% trans "Approach" %}</p>
         <h2 id="approach-heading" class="mt-5 max-w-3xl text-4xl text-navy md:text-6xl">{{ approach.heading }}</h2>
         <p class="mt-6 max-w-2xl text-lg leading-relaxed text-muted">{{ approach.intro }}</p>
       </div>
@@ -155,7 +155,7 @@
   <section class="section bg-ivory" id="why" aria-labelledby="why-heading">
     <div class="container-page">
       <div data-reveal>
-        <p class="kicker">The firm</p>
+        <p class="kicker">{% trans "The firm" %}</p>
         <h2 id="why-heading" class="mt-5 text-4xl text-navy md:text-6xl">{{ reasons.heading }}</h2>
         <p class="mt-6 max-w-2xl text-lg leading-relaxed text-muted">{{ reasons.intro }}</p>
       </div>
@@ -173,12 +173,12 @@
   <section class="on-dark section bg-navy text-ivory" aria-labelledby="invite-heading">
     <div class="container-page grid items-end gap-10 lg:grid-cols-12" data-reveal>
       <div class="lg:col-span-8">
-        <p class="kicker kicker-light">Contact</p>
+        <p class="kicker kicker-light">{% trans "Contact" %}</p>
         <h2 id="invite-heading" class="mt-5 text-4xl text-ivory md:text-6xl">{{ contact.heading }}</h2>
         <p class="mt-6 max-w-xl text-lg leading-relaxed text-ivory/80">{{ contact.intro }}</p>
       </div>
       <div class="lg:col-span-4 lg:justify-self-end">
-        <a class="btn btn-light" href="{% url 'contact' %}">Contact Our Team</a>
+        <a class="btn btn-light" href="{% url 'contact' %}">{% trans "Contact Our Team" %}</a>
       </div>
     </div>
   </section>

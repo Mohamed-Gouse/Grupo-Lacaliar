@@ -1,15 +1,16 @@
+{% load i18n %}
 <footer class="on-dark bg-navy text-ivory">
   <div class="container-page section">
     <div class="grid gap-14 md:grid-cols-2 lg:grid-cols-12">
       <div class="lg:col-span-4">
-        <a href="{% url 'home' %}" class="inline-flex items-center gap-3 text-ivory no-underline" aria-label="{{ company.name }}, home">
+        <a href="{% url 'home' %}" class="inline-flex items-center gap-3 text-ivory no-underline" aria-label="{{ company.name }}, {% trans 'home' %}">
           {% include "components/logo.html" %}
           <span class="font-serif text-3xl leading-none">{{ company.name }}</span>
         </a>
         <p class="mt-6 max-w-sm text-sm leading-relaxed text-ivory/80">{{ company.footer_summary }}</p>
       </div>
       <div class="lg:col-span-2">
-        <p class="text-xs font-medium uppercase tracking-[0.16em] text-gold">Navigation</p>
+        <p class="text-xs font-medium uppercase tracking-[0.16em] text-gold">{% trans "Navigation" %}</p>
         <ul class="mt-5 space-y-3 text-sm">
           {% for item in nav %}
             <li><a class="text-ivory/85 no-underline hover:text-ivory" href="{% url item.href_name %}">{{ item.label }}</a></li>
@@ -17,7 +18,7 @@
         </ul>
       </div>
       <div class="lg:col-span-3">
-        <p class="text-xs font-medium uppercase tracking-[0.16em] text-gold">Services</p>
+        <p class="text-xs font-medium uppercase tracking-[0.16em] text-gold">{% trans "Services" %}</p>
         <ul class="mt-5 space-y-3 text-sm">
           {% for service in services %}
             <li><a class="text-ivory/85 no-underline hover:text-ivory" href="{% url 'business' %}#{{ service.id }}">{{ service.title }}</a></li>
@@ -25,7 +26,7 @@
         </ul>
       </div>
       <div class="lg:col-span-3">
-        <p class="text-xs font-medium uppercase tracking-[0.16em] text-gold">Contact</p>
+        <p class="text-xs font-medium uppercase tracking-[0.16em] text-gold">{% trans "Contact" %}</p>
         <ul class="mt-5 space-y-3 text-sm text-ivory/85">
           <li>
             <a class="text-ivory underline" href="mailto:{{ contact.email }}">{{ contact.email }}</a>
@@ -41,9 +42,9 @@
       </div>
     </div>
     <div class="mt-16 flex flex-col gap-4 border-t border-white/15 pt-6 text-sm text-ivory/70 md:flex-row md:items-center md:justify-between">
-      <p class="m-0">&copy; {% now "Y" %} {{ company.name }}. All rights reserved.</p>
+      <p class="m-0">&copy; {% now "Y" %} {{ company.name }}. {% trans "All rights reserved." %}</p>
       <div class="flex flex-wrap gap-x-6 gap-y-2">
-        <a class="text-ivory/80 underline" href="{% url 'privacy' %}">Privacy Policy</a>
+        <a class="text-ivory/80 underline" href="{% url 'privacy' %}">{% trans "Privacy Policy" %}</a>
       </div>
     </div>
   </div>

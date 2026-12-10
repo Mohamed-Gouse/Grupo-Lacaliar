@@ -1,6 +1,7 @@
-{% load static website_tags %}
+{% load i18n static website_tags %}
+{% get_current_language as LANGUAGE_CODE %}
 <!DOCTYPE html>
-<html lang="en">
+<html lang="{{ LANGUAGE_CODE }}">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -17,7 +18,7 @@
       <meta property="og:url" content="{{ request.scheme }}://{{ request.get_host }}{{ request.path }}">
       <meta property="og:site_name" content="{{ company.name }}">
       <meta property="og:image" content="{{ request.scheme }}://{{ request.get_host }}{% static page.og_image %}">
-      <meta property="og:locale" content="en_US">
+      <meta property="og:locale" content="{% if LANGUAGE_CODE == 'es' %}es_MX{% else %}en_US{% endif %}">
       <meta name="twitter:card" content="summary_large_image">
       <meta name="twitter:title" content="{{ page.title }}">
       <meta name="twitter:description" content="{{ page.description }}">
@@ -60,7 +61,7 @@
     {% block extra_head %}{% endblock %}
   </head>
   <body class="min-h-screen bg-ivory text-charcoal antialiased">
-    <a class="skip-link" href="#content">Skip to content</a>
+    <a class="skip-link" href="#content">{% trans "Skip to content" %}</a>
     {% include "components/header.html" %}
     <main id="content">
       {% block content %}{% endblock %}

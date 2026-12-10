@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% load website_tags %}
+{% load i18n website_tags %}
 
 {% block extra_head %}
   <script type="application/ld+json">{{ person_jsonld|jsonld }}</script>
@@ -17,9 +17,9 @@
   <section class="section bg-ivory" aria-labelledby="messages-page-heading">
     <div class="container-page">
       <div data-reveal>
-        <p class="kicker">Messages</p>
-        <h2 id="messages-page-heading" class="mt-5 text-4xl text-navy md:text-6xl">Messages from Our Leadership</h2>
-        <p class="mt-6 max-w-2xl leading-relaxed text-muted">Short notes on ownership, direction, and the care of the firm’s assets.</p>
+        <p class="kicker">{% trans "Messages" %}</p>
+        <h2 id="messages-page-heading" class="mt-5 text-4xl text-navy md:text-6xl">{% trans "Messages from Our Leadership" %}</h2>
+        <p class="mt-6 max-w-2xl leading-relaxed text-muted">{% trans "Short notes on ownership, direction, and the care of the firm’s assets." %}</p>
       </div>
       {% include "components/message_cards.html" %}
     </div>
