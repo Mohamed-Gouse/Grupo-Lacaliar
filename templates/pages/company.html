@@ -68,17 +68,12 @@
       </div>
       <div class="lg:col-span-8">
         <p class="text-lg leading-relaxed">{{ overview.headquarters }}</p>
-        <p class="mt-6 text-sm font-medium uppercase tracking-[0.14em] text-navy">Confirmed location</p>
-        <p class="mt-2 font-serif text-4xl text-navy">{{ company.location }}</p>
-        <p class="mt-8 text-sm font-medium uppercase tracking-[0.14em] text-navy">Sample street address</p>
-        <address class="mt-3 not-italic text-lg leading-relaxed">
+        <p class="mt-6 font-serif text-4xl text-navy">{{ company.location }}</p>
+        <address class="mt-6 not-italic text-lg leading-relaxed">
           {% for line in contact.address %}
             {{ line }}{% if not forloop.last %}<br>{% endif %}
           {% endfor %}
         </address>
-        {% if contact.address_is_placeholder %}
-          <p class="mt-4 max-w-xl border border-gold/40 bg-white px-4 py-3 text-sm text-muted">{{ contact.address_note }}</p>
-        {% endif %}
       </div>
     </div>
   </section>

@@ -105,11 +105,7 @@ OVERVIEW = {
         "Real estate portfolio management.",
     ],
     "headquarters_title": "Company headquarters",
-    "headquarters": (
-        "Grupo Lacaliar is based in Mexico. The street address shown on the "
-        "contact page is a temporary sample and must be verified before it is "
-        "treated as the published headquarters."
-    ),
+    "headquarters": "Grupo Lacaliar is based in Mexico.",
 }
 
 # value: None displays "To Be Announced". Replace None with a confirmed number only.
@@ -493,8 +489,8 @@ CONTACT = {
         "06600 Ciudad de México, CDMX",
         "Mexico",
     ],
-    "address_is_placeholder": True,
-    "address_note": "This is a sample address and must be verified before publication.",
+    "address_is_placeholder": False,
+    "address_note": "",
     "social": [],
 }
 

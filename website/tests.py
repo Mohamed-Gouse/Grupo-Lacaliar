@@ -24,7 +24,8 @@ class SiteContentTests(TestCase):
         response = self.client.get("/company/")
         self.assertContains(response, "Net worth")
         self.assertContains(response, "Gross asset value")
-        self.assertContains(response, "sample address")
+        self.assertContains(response, "Av. Paseo de la Reforma 250")
+        self.assertNotContains(response, "sample address")
         self.assertNotContains(response, "To Be Announced")
         self.assertNotContains(response, "Pending approval")
 
@@ -45,9 +46,11 @@ class SiteContentTests(TestCase):
         self.assertContains(response, "does not list properties")
         self.assertNotContains(response, "bedrooms")
 
-    def test_contact_page_marks_the_sample_address(self):
+    def test_contact_page_shows_the_address_and_email(self):
         response = self.client.get("/contact/")
-        self.assertContains(response, "sample address")
+        self.assertContains(response, "Av. Paseo de la Reforma 250")
+        self.assertNotContains(response, "sample address")
+        self.assertNotContains(response, "must be verified")
         self.assertContains(response, "info@grupolacaliar.com")
         self.assertNotContains(response, "To Be Announced")
         self.assertNotContains(response, "tel:")

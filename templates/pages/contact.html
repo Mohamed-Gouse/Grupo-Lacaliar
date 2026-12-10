@@ -19,17 +19,12 @@
           <div>
             <dt class="text-xs font-medium uppercase tracking-[0.14em] text-navy">Location</dt>
             <dd class="m-0 mt-2">
-              <p class="m-0 text-sm font-medium uppercase tracking-[0.12em] text-navy">Confirmed</p>
               <p class="m-0 font-serif text-3xl text-navy">{{ company.location }}</p>
-              <p class="mb-0 mt-4 text-sm font-medium uppercase tracking-[0.12em] text-navy">Sample address</p>
-              <address class="mt-1 not-italic leading-relaxed">
+              <address class="mt-4 not-italic leading-relaxed">
                 {% for line in contact.address %}
                   {{ line }}{% if not forloop.last %}<br>{% endif %}
                 {% endfor %}
               </address>
-              {% if contact.address_is_placeholder %}
-                <p class="mt-4 border border-gold/40 bg-ivory px-4 py-3 text-sm text-muted">{{ contact.address_note }}</p>
-              {% endif %}
             </dd>
           </div>
         </dl>

@@ -36,9 +36,6 @@
                 {{ line }}{% if not forloop.last %}<br>{% endif %}
               {% endfor %}
             </address>
-            {% if contact.address_is_placeholder %}
-              <span class="mt-2 block text-ivory/70">{{ contact.address_note }}</span>
-            {% endif %}
           </li>
         </ul>
       </div>
