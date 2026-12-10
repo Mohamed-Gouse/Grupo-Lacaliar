@@ -119,3 +119,60 @@ class SiteContentTests(TestCase):
     def test_unknown_page(self):
         response = self.client.get("/not-a-page/")
         self.assertContains(response, "Page not found", status_code=404)
+
+
+class CanonicalHostRedirectTests(TestCase):
+    @override_settings(
+        ALLOWED_HOSTS=[
+            "grupolacaliar.onrender.com",
+            "grupolacaliar.com",
+            "www.grupolacaliar.com",
+            "testserver",
+        ],
+        CANONICAL_HOST="grupolacaliar.com",
+        CANONICAL_REDIRECT_HOSTS=("grupolacaliar.onrender.com",),
+        RENDER_EXTERNAL_HOSTNAME="grupolacaliar.onrender.com",
+    )
+    def test_render_homepage_redirects_to_canonical(self):
+        response = self.client.get("/", HTTP_HOST="grupolacaliar.onrender.com")
+        self.assertEqual(response.status_code, 301)
+        self.assertEqual(response["Location"], "https://grupolacaliar.com/")
+
+    @override_settings(
+        ALLOWED_HOSTS=[
+            "grupolacaliar.onrender.com",
+            "grupolacaliar.com",
+            "www.grupolacaliar.com",
+        ],
+        CANONICAL_HOST="grupolacaliar.com",
+        CANONICAL_REDIRECT_HOSTS=("grupolacaliar.onrender.com",),
+        RENDER_EXTERNAL_HOSTNAME="grupolacaliar.onrender.com",
+    )
+    def test_render_nested_path_and_query_are_preserved(self):
+        response = self.client.get(
+            "/contact/?ref=newsletter&utm=1",
+            HTTP_HOST="grupolacaliar.onrender.com",
+        )
+        self.assertEqual(response.status_code, 301)
+        self.assertEqual(
+            response["Location"],
+            "https://grupolacaliar.com/contact/?ref=newsletter&utm=1",
+        )
+
+    @override_settings(
+        ALLOWED_HOSTS=[
+            "grupolacaliar.onrender.com",
+            "grupolacaliar.com",
+            "www.grupolacaliar.com",
+        ],
+        CANONICAL_HOST="grupolacaliar.com",
+        CANONICAL_REDIRECT_HOSTS=("grupolacaliar.onrender.com",),
+        RENDER_EXTERNAL_HOSTNAME="grupolacaliar.onrender.com",
+    )
+    def test_official_and_www_hosts_are_not_redirected_by_middleware(self):
+        official = self.client.get("/company/", HTTP_HOST="grupolacaliar.com")
+        self.assertEqual(official.status_code, 200)
+
+        www = self.client.get("/company/", HTTP_HOST="www.grupolacaliar.com")
+        self.assertEqual(www.status_code, 200)
+        self.assertNotIn("Location", www)

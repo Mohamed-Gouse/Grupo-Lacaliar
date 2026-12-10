@@ -23,6 +23,17 @@ RENDER_EXTERNAL_HOSTNAME = os.environ.get("RENDER_EXTERNAL_HOSTNAME")
 if RENDER_EXTERNAL_HOSTNAME and RENDER_EXTERNAL_HOSTNAME not in ALLOWED_HOSTS:
     ALLOWED_HOSTS.append(RENDER_EXTERNAL_HOSTNAME)
 
+# Official site hostname. Render subdomain requests are 301'd here.
+CANONICAL_HOST = os.environ.get("CANONICAL_HOST", "grupolacaliar.com").strip().lower()
+CANONICAL_REDIRECT_HOSTS = tuple(
+    host.strip().lower()
+    for host in os.environ.get(
+        "CANONICAL_REDIRECT_HOSTS",
+        "grupolacaliar.onrender.com",
+    ).split(",")
+    if host.strip()
+)
+
 CSRF_TRUSTED_ORIGINS = [
     origin.strip()
     for origin in os.environ.get(
@@ -35,7 +46,12 @@ if RENDER_EXTERNAL_HOSTNAME:
     render_origin = f"https://{RENDER_EXTERNAL_HOSTNAME}"
     if render_origin not in CSRF_TRUSTED_ORIGINS:
         CSRF_TRUSTED_ORIGINS.append(render_origin)
-    SECURE_PROXY_SSL_HEADER = ("HTTP_X_FORWARDED_PROTO", "https")
+
+# Render terminates TLS and forwards HTTP to the app.
+SECURE_PROXY_SSL_HEADER = ("HTTP_X_FORWARDED_PROTO", "https")
+# Keep the Render subdomain reachable; only middleware redirects it.
+# Do not enable SECURE_SSL_REDIRECT here — Render already serves HTTPS.
+
 
 INSTALLED_APPS = [
     "django.contrib.admin",
@@ -50,6 +66,7 @@ INSTALLED_APPS = [
 
 MIDDLEWARE = [
     "django.middleware.security.SecurityMiddleware",
+    "backend.middleware.CanonicalHostRedirectMiddleware",
     "whitenoise.middleware.WhiteNoiseMiddleware",
     "django.contrib.sessions.middleware.SessionMiddleware",
     "django.middleware.common.CommonMiddleware",
