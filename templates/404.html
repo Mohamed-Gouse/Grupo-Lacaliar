@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+
+{% block title %}Page not found | Grupo Lacaliar{% endblock %}
+{% block description %}The page you requested is not on the Grupo Lacaliar website.{% endblock %}
+{% block robots %}noindex, follow{% endblock %}
+
+{% block content %}
+  <section class="section page-offset bg-ivory">
+    <div class="container-page">
+      <p class="kicker">404</p>
+      <h1 class="mt-5 text-5xl text-navy md:text-7xl">Page not found</h1>
+      <p class="measure mt-6 text-lg text-muted">The address may be out of date, or the page may have been moved.</p>
+      <a class="btn btn-primary mt-8" href="{% url 'home' %}">Back to home</a>
+    </div>
+  </section>
+{% endblock %}

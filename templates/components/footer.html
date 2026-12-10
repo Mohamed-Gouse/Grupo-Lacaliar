@@ -1,0 +1,67 @@
+<footer class="on-dark bg-navy text-ivory">
+  <div class="container-page section">
+    <div class="grid gap-14 md:grid-cols-2 lg:grid-cols-12">
+      <div class="lg:col-span-4">
+        <a href="{% url 'home' %}" class="inline-flex items-center gap-3 text-ivory no-underline" aria-label="{{ company.name }}, home">
+          {% include "components/logo.html" %}
+          <span class="font-serif text-3xl leading-none">{{ company.name }}</span>
+        </a>
+        <p class="mt-6 max-w-sm text-sm leading-relaxed text-ivory/80">{{ company.footer_summary }}</p>
+      </div>
+      <div class="lg:col-span-2">
+        <p class="text-xs font-medium uppercase tracking-[0.16em] text-gold">Navigation</p>
+        <ul class="mt-5 space-y-3 text-sm">
+          {% for item in nav %}
+            <li><a class="text-ivory/85 no-underline hover:text-ivory" href="{% url item.href_name %}">{{ item.label }}</a></li>
+          {% endfor %}
+        </ul>
+      </div>
+      <div class="lg:col-span-3">
+        <p class="text-xs font-medium uppercase tracking-[0.16em] text-gold">Services</p>
+        <ul class="mt-5 space-y-3 text-sm">
+          {% for service in services %}
+            <li><a class="text-ivory/85 no-underline hover:text-ivory" href="{% url 'business' %}#{{ service.id }}">{{ service.title }}</a></li>
+          {% endfor %}
+        </ul>
+      </div>
+      <div class="lg:col-span-3">
+        <p class="text-xs font-medium uppercase tracking-[0.16em] text-gold">Contact</p>
+        <ul class="mt-5 space-y-3 text-sm text-ivory/85">
+          <li>
+            Email:
+            {% if contact.email %}
+              <a class="text-ivory underline" href="mailto:{{ contact.email }}">{{ contact.email }}</a>
+            {% else %}
+              To Be Announced
+            {% endif %}
+          </li>
+          <li>
+            Phone:
+            {% if contact.phone %}
+              <a class="text-ivory underline" href="tel:{{ contact.phone }}">{{ contact.phone }}</a>
+            {% else %}
+              To Be Announced
+            {% endif %}
+          </li>
+          <li>
+            <address class="not-italic">
+              {% for line in contact.address %}
+                {{ line }}{% if not forloop.last %}<br>{% endif %}
+              {% endfor %}
+            </address>
+            {% if contact.address_is_placeholder %}
+              <span class="mt-2 block text-ivory/70">{{ contact.address_note }}</span>
+            {% endif %}
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="mt-16 flex flex-col gap-4 border-t border-white/15 pt-6 text-sm text-ivory/70 md:flex-row md:items-center md:justify-between">
+      <p class="m-0">&copy; {% now "Y" %} {{ company.name }}. All rights reserved.</p>
+      <div class="flex flex-wrap gap-x-6 gap-y-2">
+        <a class="text-ivory/80 underline" href="{% url 'privacy' %}">Privacy Policy</a>
+        <a class="text-ivory/80 underline" href="https://unsplash.com" rel="noopener noreferrer">Architectural photography via Unsplash</a>
+      </div>
+    </div>
+  </div>
+</footer>

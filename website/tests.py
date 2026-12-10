@@ -1,0 +1,102 @@
+from django.test import TestCase, override_settings
+
+from website.models import ContactInquiry
+
+
+class SiteContentTests(TestCase):
+    def test_home_presents_the_firm_without_invented_figures(self):
+        response = self.client.get("/")
+        body = response.content.decode()
+        self.assertContains(response, "Strategic Real Estate Investments.")
+        self.assertContains(response, "Lasting Value.")
+        self.assertContains(response, "Strategy follows ownership")
+        self.assertNotContains(response, "José Guadalupe Marty Martínez")
+        self.assertGreaterEqual(body.count("To Be Announced"), 6)
+        self.assertContains(response, "Denominated in USD")
+        self.assertNotIn("billion", body.lower())
+        self.assertNotIn("award", body.lower())
+        self.assertNotIn("developer", body.lower())
+        self.assertNotContains(response, "$")
+
+    def test_company_distinguishes_net_worth_from_assets(self):
+        response = self.client.get("/company/")
+        self.assertContains(response, "Estimated Company Net Worth")
+        self.assertContains(response, "Total Asset Value")
+        self.assertContains(response, "No valuation published")
+        self.assertContains(response, "sample address")
+
+    def test_leadership_does_not_invent_people(self):
+        response = self.client.get("/leadership/")
+        body = response.content.decode()
+        self.assertContains(response, "José Guadalupe Marty Martínez")
+        self.assertContains(response, "Acquisition, sale, investment, and management are one practice.")
+        self.assertContains(response, "Each decision is weighed against the portfolio")
+        self.assertContains(response, "Property under the firm")
+        self.assertNotIn("mba", body.lower())
+        self.assertNotIn("harvard", body.lower())
+
+    def test_business_is_not_a_listing_site(self):
+        response = self.client.get("/business/")
+        self.assertContains(response, "does not list properties")
+        self.assertNotContains(response, "bedrooms")
+
+    def test_contact_page_marks_the_sample_address(self):
+        response = self.client.get("/contact/")
+        self.assertContains(response, "sample address")
+        self.assertContains(response, "To Be Announced")
+
+    def test_invalid_contact_is_rejected(self):
+        response = self.client.post(
+            "/contact/",
+            {
+                "name": "A",
+                "email": "not-an-email",
+                "phone": "12",
+                "subject": "Hi",
+                "message": "short",
+            },
+        )
+        self.assertEqual(response.status_code, 200)
+        self.assertEqual(ContactInquiry.objects.count(), 0)
+        self.assertContains(response, "Please correct the following.")
+
+    def test_valid_contact_is_recorded(self):
+        response = self.client.post(
+            "/contact/",
+            {
+                "name": "Ana López",
+                "email": "ana@example.com",
+                "phone": "+52 55 1234 5678",
+                "subject": "Portfolio inquiry",
+                "message": "I would like to discuss asset management.",
+            },
+            follow=True,
+        )
+        self.assertEqual(response.redirect_chain, [("/contact/", 302)])
+        inquiry = ContactInquiry.objects.get()
+        self.assertEqual(inquiry.email, "ana@example.com")
+        self.assertContains(response, "Your message has been received")
+
+    def test_honeypot_is_not_stored(self):
+        response = self.client.post(
+            "/contact/",
+            {
+                "name": "Ana López",
+                "email": "ana@example.com",
+                "phone": "+52 55 1234 5678",
+                "subject": "Portfolio inquiry",
+                "message": "I would like to discuss asset management.",
+                "website": "https://spam.example",
+            },
+        )
+        self.assertRedirects(response, "/contact/")
+        self.assertEqual(ContactInquiry.objects.count(), 0)
+
+    def test_sitemap_and_robots(self):
+        self.assertContains(self.client.get("/robots.txt"), "Sitemap:")
+        self.assertContains(self.client.get("/sitemap.xml"), "/leadership/")
+
+    @override_settings(DEBUG=False, ALLOWED_HOSTS=["testserver"])
+    def test_unknown_page(self):
+        response = self.client.get("/not-a-page/")
+        self.assertContains(response, "Page not found", status_code=404)

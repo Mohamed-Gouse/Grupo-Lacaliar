@@ -1,0 +1,8 @@
+<ul class="mt-12 grid list-none gap-6 p-0 lg:grid-cols-3">
+  {% for message in messages_from_leadership %}
+    <li class="border border-line bg-white p-7" data-reveal>
+      <p class="m-0 text-xs font-medium uppercase tracking-[0.16em] text-navy">{{ message.heading }}</p>
+      <p class="mb-0 mt-5 leading-relaxed text-charcoal">{{ message.card }}</p>
+    </li>
+  {% endfor %}
+</ul>

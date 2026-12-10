@@ -1,0 +1,101 @@
+{% extends "base.html" %}
+
+{% block content %}
+  {% include "components/page_hero.html" %}
+
+  <section class="section bg-white">
+    <div class="container-page grid gap-16 lg:grid-cols-12">
+      <div class="lg:col-span-4" data-reveal>
+        <p class="kicker">Details</p>
+        <h2 class="mt-5 text-4xl text-navy">Reach the team</h2>
+        <p class="mt-5 leading-relaxed text-muted">{{ contact.intro }}</p>
+        <dl class="mt-10 space-y-6">
+          <div>
+            <dt class="text-xs font-medium uppercase tracking-[0.14em] text-navy">Email</dt>
+            <dd class="m-0 mt-2">
+              {% if contact.email %}
+                <a class="text-navy underline" href="mailto:{{ contact.email }}">{{ contact.email }}</a>
+              {% else %}
+                To Be Announced
+              {% endif %}
+            </dd>
+          </div>
+          <div>
+            <dt class="text-xs font-medium uppercase tracking-[0.14em] text-navy">Phone</dt>
+            <dd class="m-0 mt-2">
+              {% if contact.phone %}
+                <a class="text-navy underline" href="tel:{{ contact.phone }}">{{ contact.phone }}</a>
+              {% else %}
+                To Be Announced
+              {% endif %}
+            </dd>
+          </div>
+          <div>
+            <dt class="text-xs font-medium uppercase tracking-[0.14em] text-navy">Location</dt>
+            <dd class="m-0 mt-2">
+              <p class="m-0 text-sm font-medium uppercase tracking-[0.12em] text-navy">Confirmed</p>
+              <p class="m-0 font-serif text-3xl text-navy">{{ company.location }}</p>
+              <p class="mb-0 mt-4 text-sm font-medium uppercase tracking-[0.12em] text-navy">Sample address</p>
+              <address class="mt-1 not-italic leading-relaxed">
+                {% for line in contact.address %}
+                  {{ line }}{% if not forloop.last %}<br>{% endif %}
+                {% endfor %}
+              </address>
+              {% if contact.address_is_placeholder %}
+                <p class="mt-4 border border-gold/40 bg-ivory px-4 py-3 text-sm text-muted">{{ contact.address_note }}</p>
+              {% endif %}
+            </dd>
+          </div>
+        </dl>
+      </div>
+
+      <div class="lg:col-span-8" data-reveal>
+        <h2 class="text-4xl text-navy">Send a message</h2>
+        <p class="mt-4 text-muted">All fields are required.</p>
+
+        {% if messages %}
+          <div class="mt-8 space-y-3" aria-live="polite">
+            {% for message in messages %}
+              <p class="status-banner" role="status">{{ message }}</p>
+            {% endfor %}
+          </div>
+        {% endif %}
+
+        {% if form.errors %}
+          <div class="status-banner mt-8" role="alert">
+            <p class="m-0 font-medium text-navy">Please correct the following.</p>
+            <ul class="mb-0 mt-3 list-disc space-y-1 pl-5">
+              {% for field in form %}
+                {% if field.name != "website" %}
+                  {% for error in field.errors %}
+                    <li><a href="#{{ field.id_for_label }}">{{ field.label }}: {{ error }}</a></li>
+                  {% endfor %}
+                {% endif %}
+              {% endfor %}
+            </ul>
+          </div>
+        {% endif %}
+
+        <form class="relative mt-8 grid gap-6" method="post" action="{% url 'contact' %}" novalidate>
+          {% csrf_token %}
+          <div class="honeypot" aria-hidden="true">
+            <label for="{{ form.website.id_for_label }}">Website</label>
+            {{ form.website }}
+          </div>
+          <div class="grid gap-6 md:grid-cols-2">
+            {% include "components/field.html" with field=form.name %}
+            {% include "components/field.html" with field=form.email %}
+          </div>
+          <div class="grid gap-6 md:grid-cols-2">
+            {% include "components/field.html" with field=form.phone %}
+            {% include "components/field.html" with field=form.subject %}
+          </div>
+          {% include "components/field.html" with field=form.message %}
+          <div>
+            <button class="btn btn-primary" type="submit">Send message</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+{% endblock %}

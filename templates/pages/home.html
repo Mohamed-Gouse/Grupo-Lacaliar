@@ -1,0 +1,185 @@
+{% extends "base.html" %}
+{% load static website_tags %}
+
+{% block extra_head %}
+  <link rel="preload" as="image" href="{% static images.hero.src %}" fetchpriority="high">
+{% endblock %}
+
+{% block content %}
+  <section class="relative flex min-h-[100svh] items-end bg-navy text-ivory">
+    <div class="pointer-events-none absolute inset-0 overflow-hidden">
+      <picture>
+        <source media="(max-width: 960px)" srcset="{% static images.hero.src_small %}" type="image/webp">
+        <img
+          src="{% static images.hero.src %}"
+          width="{{ images.hero.width }}"
+          height="{{ images.hero.height }}"
+          alt="{{ images.hero.alt }}"
+          class="absolute inset-0 h-full w-full object-cover"
+          fetchpriority="high"
+          decoding="async"
+        >
+      </picture>
+      <div class="absolute inset-0 bg-gradient-to-r from-navy via-navy/85 to-navy/25"></div>
+      <div class="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-navy/55 to-transparent"></div>
+    </div>
+    <div class="container-page relative z-10 w-full pb-16 pt-28 md:pb-24 md:pt-32">
+      <p class="kicker kicker-light" data-hero>Grupo Lacaliar · Mexico</p>
+      <h1 class="mt-8 max-w-4xl text-[clamp(2.75rem,5.4vw,5.25rem)] leading-[0.98] text-ivory" data-hero>
+        <span class="block">Strategic Real Estate Investments.</span>
+        <span class="block">Lasting Value.</span>
+      </h1>
+      <p class="mt-8 max-w-xl text-lg leading-relaxed text-ivory" data-hero>{{ page.lede }}</p>
+      <div class="mt-10 flex flex-col gap-4 sm:flex-row" data-hero>
+        <a class="btn btn-light" href="{% url 'company' %}">Discover Our Company</a>
+        <a class="btn btn-ghost" href="{% url 'contact' %}">Contact Our Team</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section bg-white" id="overview" aria-labelledby="overview-heading">
+    <div class="container-page grid items-center gap-14 lg:grid-cols-12">
+      <div class="lg:col-span-6" data-reveal>
+        <p class="kicker">Company</p>
+        <h2 id="overview-heading" class="mt-5 text-4xl text-navy md:text-6xl">{{ overview.heading }}</h2>
+        <p class="measure mt-6 text-lg leading-relaxed">{{ overview.intro }}</p>
+        <ul class="mt-8 space-y-3 pl-0">
+          {% for activity in overview.activities %}
+            <li class="flex gap-3 border-t border-line py-3">
+              <span class="font-serif text-xl text-navy" aria-hidden="true">0{{ forloop.counter }}</span>
+              <span>{{ activity }}</span>
+            </li>
+          {% endfor %}
+        </ul>
+        <a class="link-arrow mt-8" href="{% url 'company' %}">
+          Read the company profile
+          {% include "components/icon.html" with name="arrow" %}
+        </a>
+      </div>
+      <div class="relative lg:col-span-5 lg:col-start-8" data-reveal>
+        <div class="absolute -bottom-4 -left-4 hidden h-full w-full border border-gold md:block" aria-hidden="true"></div>
+        <div class="media-zoom relative">
+          <img
+            src="{% static images.residence.src %}"
+            width="{{ images.residence.width }}"
+            height="{{ images.residence.height }}"
+            alt="{{ images.residence.alt }}"
+            class="aspect-[4/5] w-full object-cover"
+            loading="lazy"
+            decoding="async"
+          >
+        </div>
+      </div>
+    </div>
+  </section>
+
+  {% include "components/financials.html" %}
+
+  <section class="section bg-white" id="business" aria-labelledby="services-heading">
+    <div class="container-page">
+      <div data-reveal>
+        <p class="kicker">Business</p>
+        <h2 id="services-heading" class="mt-5 max-w-3xl text-4xl text-navy md:text-6xl">Our Business &amp; Services</h2>
+        <p class="mt-6 max-w-2xl text-lg leading-relaxed text-muted">Four practices cover the firm’s work. Properties are not listed or searched on this website.</p>
+      </div>
+      <div class="mt-14 grid gap-8 md:grid-cols-2">
+        {% for service in services %}
+          {% with image=images|lookup:service.image %}
+            <article class="flex h-full flex-col border border-line bg-ivory" data-reveal>
+              <a class="media-zoom block" href="{% url 'business' %}#{{ service.id }}">
+                <img
+                  src="{% static image.src %}"
+                  width="{{ image.width }}"
+                  height="{{ image.height }}"
+                  alt="{{ image.alt }}"
+                  class="aspect-[16/10] w-full object-cover"
+                  loading="lazy"
+                  decoding="async"
+                >
+              </a>
+              <div class="flex flex-1 flex-col p-7">
+                <span class="text-navy">{% include "components/icon.html" with name=service.icon %}</span>
+                <h3 class="mt-4 text-3xl text-navy">{{ service.title }}</h3>
+                <p class="mt-3 text-muted">{{ service.summary }}</p>
+                <ul class="mt-5 space-y-2 text-sm">
+                  {% for point in service.points %}
+                    <li class="border-t border-line pt-2">{{ point.title }}</li>
+                  {% endfor %}
+                </ul>
+                <a class="link-arrow mt-6" href="{% url 'business' %}#{{ service.id }}">
+                  View this practice
+                  {% include "components/icon.html" with name="arrow" %}
+                </a>
+              </div>
+            </article>
+          {% endwith %}
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+
+  <section class="section bg-ivory" id="messages" aria-labelledby="messages-heading">
+    <div class="container-page">
+      <div data-reveal>
+        <p class="kicker">Editorial</p>
+        <h2 id="messages-heading" class="mt-5 text-4xl text-navy md:text-6xl">Messages from Our Leadership</h2>
+        <p class="mt-6 max-w-2xl leading-relaxed text-muted">Short notes on ownership, direction, and the care of the firm’s assets.</p>
+      </div>
+      {% include "components/message_cards.html" %}
+      <a class="link-arrow mt-10" href="{% url 'leadership' %}">
+        Read the leadership page
+        {% include "components/icon.html" with name="arrow" %}
+      </a>
+    </div>
+  </section>
+
+  <section class="section bg-white" id="approach" aria-labelledby="approach-heading">
+    <div class="container-page">
+      <div data-reveal>
+        <p class="kicker">Approach</p>
+        <h2 id="approach-heading" class="mt-5 max-w-3xl text-4xl text-navy md:text-6xl">{{ approach.heading }}</h2>
+        <p class="mt-6 max-w-2xl text-lg leading-relaxed text-muted">{{ approach.intro }}</p>
+      </div>
+      <ol class="mt-14 grid list-none gap-10 p-0 md:grid-cols-2">
+        {% for point in approach.points %}
+          <li class="border-t border-line pt-6" data-reveal>
+            <p class="m-0 font-serif text-3xl text-navy">{{ point.number }}</p>
+            <h3 class="mt-3 text-3xl text-navy">{{ point.title }}</h3>
+            <p class="mt-3 text-muted">{{ point.body }}</p>
+          </li>
+        {% endfor %}
+      </ol>
+    </div>
+  </section>
+
+  <section class="section bg-ivory" id="why" aria-labelledby="why-heading">
+    <div class="container-page">
+      <div data-reveal>
+        <p class="kicker">The firm</p>
+        <h2 id="why-heading" class="mt-5 text-4xl text-navy md:text-6xl">{{ reasons.heading }}</h2>
+        <p class="mt-6 max-w-2xl text-lg leading-relaxed text-muted">{{ reasons.intro }}</p>
+      </div>
+      <ul class="mt-14 grid list-none gap-10 p-0 sm:grid-cols-2 xl:grid-cols-5">
+        {% for reason in reasons.points %}
+          <li class="border-t-2 border-gold pt-6" data-reveal>
+            <h3 class="text-[1.7rem] text-navy">{{ reason.title }}</h3>
+            <p class="mt-3 text-sm leading-relaxed text-muted">{{ reason.body }}</p>
+          </li>
+        {% endfor %}
+      </ul>
+    </div>
+  </section>
+
+  <section class="on-dark section bg-navy text-ivory" aria-labelledby="invite-heading">
+    <div class="container-page grid items-end gap-10 lg:grid-cols-12" data-reveal>
+      <div class="lg:col-span-8">
+        <p class="kicker kicker-light">Contact</p>
+        <h2 id="invite-heading" class="mt-5 text-4xl text-ivory md:text-6xl">{{ contact.heading }}</h2>
+        <p class="mt-6 max-w-xl text-lg leading-relaxed text-ivory/80">{{ contact.intro }}</p>
+      </div>
+      <div class="lg:col-span-4 lg:justify-self-end">
+        <a class="btn btn-light" href="{% url 'contact' %}">Contact Our Team</a>
+      </div>
+    </div>
+  </section>
+{% endblock %}

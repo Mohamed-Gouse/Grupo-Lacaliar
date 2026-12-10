@@ -1,0 +1,42 @@
+{% extends "base.html" %}
+{% load static website_tags %}
+
+{% block content %}
+  {% include "components/page_hero.html" %}
+
+  {% for service in services %}
+    {% with image=images|lookup:service.image %}
+      <section id="{{ service.id }}" class="section {% if forloop.counter|divisibleby:2 %}bg-ivory{% else %}bg-white{% endif %}" aria-labelledby="{{ service.id }}-heading">
+        <div class="container-page grid items-center gap-12 lg:grid-cols-12">
+          <div class="{% if forloop.counter|divisibleby:2 %}lg:order-2 {% endif %}lg:col-span-5" data-reveal>
+            <div class="media-zoom">
+              <img
+                src="{% static image.src %}"
+                width="{{ image.width }}"
+                height="{{ image.height }}"
+                alt="{{ image.alt }}"
+                class="aspect-[4/5] w-full object-cover"
+                loading="lazy"
+                decoding="async"
+              >
+            </div>
+          </div>
+          <div class="{% if forloop.counter|divisibleby:2 %}lg:order-1 {% endif %}lg:col-span-7" data-reveal>
+            <p class="kicker">0{{ forloop.counter }}</p>
+            <div class="mt-5 text-navy">{% include "components/icon.html" with name=service.icon %}</div>
+            <h2 id="{{ service.id }}-heading" class="mt-4 text-4xl text-navy md:text-6xl">{{ service.title }}</h2>
+            <p class="mt-5 max-w-xl text-lg leading-relaxed text-muted">{{ service.summary }}</p>
+            <div class="mt-8 space-y-6">
+              {% for point in service.points %}
+                <div class="border-t border-line pt-5">
+                  <h3 class="text-2xl text-navy">{{ point.title }}</h3>
+                  <p class="mt-2 max-w-xl text-muted">{{ point.body }}</p>
+                </div>
+              {% endfor %}
+            </div>
+          </div>
+        </div>
+      </section>
+    {% endwith %}
+  {% endfor %}
+{% endblock %}

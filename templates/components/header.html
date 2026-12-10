@@ -1,0 +1,35 @@
+<header data-header data-header-tone="{% if page_id == 'home' or page.image %}overlay{% else %}solid{% endif %}" class="fixed inset-x-0 top-0 z-40{% if page_id == 'home' or page.image %} is-overlay{% endif %}">
+  <div class="container-page flex h-20 items-center justify-between gap-6">
+    <a href="{% url 'home' %}" class="flex items-center gap-3 text-inherit no-underline" aria-label="{{ company.name }}, home">
+      {% include "components/logo.html" %}
+      <span class="font-serif text-[1.7rem] leading-none tracking-tight">{{ company.name }}</span>
+    </a>
+    <nav class="hidden items-center gap-8 lg:flex" aria-label="Primary">
+      {% for item in nav %}
+        {% if item.id == "contact" %}
+          <a class="header-cta btn btn-primary" href="{% url item.href_name %}" {% if page_id == item.id %}aria-current="page"{% endif %}>{{ item.label }}</a>
+        {% else %}
+          <a class="nav-link" href="{% url item.href_name %}" {% if page_id == item.id %}aria-current="page"{% endif %}>{{ item.label }}</a>
+        {% endif %}
+      {% endfor %}
+    </nav>
+    <button type="button" class="inline-flex items-center gap-3 lg:hidden" data-nav-toggle aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu">
+      <span class="text-xs font-medium uppercase tracking-[0.16em]">Menu</span>
+      <span class="flex flex-col gap-1.5" aria-hidden="true">
+        <span class="block h-px w-6 bg-current"></span>
+        <span class="block h-px w-6 bg-current"></span>
+      </span>
+    </button>
+  </div>
+</header>
+<div id="mobile-nav" class="mobile-nav" data-nav-panel hidden role="dialog" aria-modal="true" aria-label="Menu">
+  <div class="flex items-center justify-between">
+    <span class="font-serif text-2xl">{{ company.name }}</span>
+    <button type="button" class="text-xs font-medium uppercase tracking-[0.16em]" data-nav-close>Close</button>
+  </div>
+  <nav class="mt-16 flex flex-col gap-6" aria-label="Mobile">
+    {% for item in nav %}
+      <a class="font-serif text-5xl text-navy no-underline" href="{% url item.href_name %}" data-nav-close {% if page_id == item.id %}aria-current="page"{% endif %}>{{ item.label }}</a>
+    {% endfor %}
+  </nav>
+</div>

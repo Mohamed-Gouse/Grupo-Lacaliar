@@ -1,0 +1,22 @@
+<article>
+  <div>
+    <p class="kicker">{% if person.heading %}{{ person.heading }}{% else %}{{ person.role }}{% endif %}</p>
+    {% if level == "h2" %}
+      <h2 class="mt-5 text-4xl text-navy md:text-6xl">{% if person.name %}{{ person.name }}{% else %}To Be Announced{% endif %}</h2>
+    {% else %}
+      <h3 class="mt-5 text-4xl text-navy md:text-5xl">{% if person.name %}{{ person.name }}{% else %}To Be Announced{% endif %}</h3>
+    {% endif %}
+    <p class="mt-4 text-sm font-medium uppercase tracking-[0.14em] text-navy">{{ person.designation }}</p>
+    {% if not person.statement_approved %}
+      <p class="mt-5 inline-flex border border-line bg-white px-3 py-1 text-xs font-medium uppercase tracking-[0.16em] text-navy">Pending approval</p>
+    {% endif %}
+    {% if person.notice %}
+      <p class="mt-5 text-sm leading-relaxed text-muted">{{ person.notice }}</p>
+    {% endif %}
+    <div class="mt-8 space-y-5">
+      {% for paragraph in person.paragraphs %}
+        <p class="measure m-0 leading-relaxed text-charcoal">{{ paragraph }}</p>
+      {% endfor %}
+    </div>
+  </div>
+</article>

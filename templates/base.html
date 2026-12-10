@@ -1,0 +1,71 @@
+{% load static website_tags %}
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light">
+    <meta name="theme-color" content="#142B36">
+    <title>{% block title %}{{ page.title }}{% endblock %}</title>
+    <meta name="description" content="{% block description %}{{ page.description }}{% endblock %}">
+    <meta name="robots" content="{% block robots %}index, follow{% endblock %}">
+    {% if page %}
+      <link rel="canonical" href="{{ request.scheme }}://{{ request.get_host }}{{ request.path }}">
+      <meta property="og:title" content="{{ page.title }}">
+      <meta property="og:description" content="{{ page.description }}">
+      <meta property="og:type" content="website">
+      <meta property="og:url" content="{{ request.scheme }}://{{ request.get_host }}{{ request.path }}">
+      <meta property="og:site_name" content="{{ company.name }}">
+      <meta property="og:image" content="{{ request.scheme }}://{{ request.get_host }}{% static page.og_image %}">
+      <meta property="og:locale" content="en_US">
+      <meta name="twitter:card" content="summary_large_image">
+      <meta name="twitter:title" content="{{ page.title }}">
+      <meta name="twitter:description" content="{{ page.description }}">
+      <meta name="twitter:image" content="{{ request.scheme }}://{{ request.get_host }}{% static page.og_image %}">
+    {% endif %}
+    <link rel="icon" href="{% static 'favicon.svg' %}" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{% static 'dist/styles.css' %}">
+    <script>
+      if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        document.documentElement.classList.add("motion");
+        window.addEventListener("DOMContentLoaded", function () {
+          window.setTimeout(function () {
+            if (!document.documentElement.classList.contains("motion-ready")) {
+              document.documentElement.classList.remove("motion");
+            }
+          }, 2500);
+        });
+      }
+    </script>
+    <noscript>
+      <style>
+        [data-header].is-overlay {
+          background: rgba(247, 245, 240, 0.96) !important;
+          color: #292d30 !important;
+          border-bottom-color: rgba(20, 43, 54, 0.08) !important;
+        }
+        @media (max-width: 1023px) {
+          .mobile-nav {
+            display: block !important;
+            position: static;
+            padding: 0 0 1.5rem;
+          }
+        }
+      </style>
+    </noscript>
+    <script type="application/ld+json">{{ structured_data|jsonld }}</script>
+    {% block extra_head %}{% endblock %}
+  </head>
+  <body class="min-h-screen bg-ivory text-charcoal antialiased">
+    <a class="skip-link" href="#content">Skip to content</a>
+    {% include "components/header.html" %}
+    <main id="content">
+      {% block content %}{% endblock %}
+    </main>
+    {% include "components/footer.html" %}
+    <script type="module" src="{% static 'dist/main.js' %}"></script>
+  </body>
+</html>

@@ -1,0 +1,21 @@
+{% load static website_tags %}
+{% with image=images|lookup:page.image %}
+  <section class="relative flex min-h-[28rem] items-end overflow-hidden bg-navy text-ivory md:min-h-[34rem]">
+    {% if image %}
+      <img
+        src="{% static image.src %}"
+        width="{{ image.width }}"
+        height="{{ image.height }}"
+        alt="{{ image.alt }}"
+        class="absolute inset-0 h-full w-full object-cover"
+        decoding="async"
+      >
+      <div class="absolute inset-0 bg-gradient-to-t from-navy via-navy/80 to-navy/40"></div>
+    {% endif %}
+    <div class="container-page relative z-10 w-full pb-16 pt-36">
+      {% include "components/breadcrumb.html" with label=page.crumb tone="light" %}
+      <h1 class="max-w-4xl text-5xl text-ivory md:text-7xl" data-hero>{{ page.heading }}</h1>
+      <p class="mt-6 max-w-2xl text-lg leading-relaxed text-ivory/85" data-hero>{{ page.lede }}</p>
+    </div>
+  </section>
+{% endwith %}
