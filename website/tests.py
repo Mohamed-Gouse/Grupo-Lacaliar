@@ -1,3 +1,4 @@
+from django.core import mail
 from django.test import TestCase, override_settings
 
 from website.models import ContactInquiry
@@ -86,6 +87,13 @@ class SiteContentTests(TestCase):
         inquiry = ContactInquiry.objects.get()
         self.assertEqual(inquiry.email, "ana@example.com")
         self.assertContains(response, "Your message has been received")
+        self.assertEqual(len(mail.outbox), 1)
+        sent = mail.outbox[0]
+        self.assertEqual(sent.to, ["info@grupolacaliar.com"])
+        self.assertEqual(sent.reply_to, ["ana@example.com"])
+        self.assertIn("Portfolio inquiry", sent.subject)
+        self.assertIn("Ana López", sent.body)
+        self.assertIn("I would like to discuss asset management.", sent.body)
 
     def test_honeypot_is_not_stored(self):
         response = self.client.post(
@@ -101,6 +109,7 @@ class SiteContentTests(TestCase):
         )
         self.assertRedirects(response, "/contact/")
         self.assertEqual(ContactInquiry.objects.count(), 0)
+        self.assertEqual(len(mail.outbox), 0)
 
     def test_sitemap_and_robots(self):
         self.assertContains(self.client.get("/robots.txt"), "Sitemap:")

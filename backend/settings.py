@@ -114,3 +114,19 @@ STORAGES = {
 DEFAULT_AUTO_FIELD = "django.db.models.BigAutoField"
 
 X_FRAME_OPTIONS = "DENY"
+
+EMAIL_HOST = os.environ.get(
+    "EMAIL_HOST",
+    "d1035.lon1.mysecurecloudhost.com",
+).strip()
+EMAIL_PORT = int(os.environ.get("EMAIL_PORT", "465"))
+EMAIL_HOST_USER = os.environ.get("EMAIL_HOST_USER", "info@grupolacaliar.com").strip()
+EMAIL_HOST_PASSWORD = os.environ.get("EMAIL_HOST_PASSWORD", "Grupo@320405")
+EMAIL_USE_SSL = os.environ.get("EMAIL_USE_SSL", "true").lower() in {"1", "true", "yes"}
+EMAIL_USE_TLS = os.environ.get("EMAIL_USE_TLS", "false").lower() in {"1", "true", "yes"}
+DEFAULT_FROM_EMAIL = os.environ.get(
+    "DEFAULT_FROM_EMAIL",
+    "Grupo Lacaliar <info@grupolacaliar.com>",
+)
+SERVER_EMAIL = DEFAULT_FROM_EMAIL
+EMAIL_BACKEND = "django.core.mail.backends.smtp.EmailBackend"
